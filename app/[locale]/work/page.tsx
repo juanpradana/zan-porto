@@ -5,7 +5,7 @@ import { getSite } from "@/lib/data";
 import { DOSSIERS } from "@/content/dossiers";
 import type { Locale } from "@/lib/types";
 
-import { Masthead } from "@/components/masthead";
+import { Masthead } from "@/components/chrome/masthead";
 import { CommandPalette } from "@/components/command-palette";
 import { paletteItems } from "@/lib/palette";
 import { DossierCard } from "@/components/dossier-card";

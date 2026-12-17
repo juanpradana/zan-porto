@@ -17,6 +17,7 @@ export interface Dict {
     statement: string;
     traceCaption: string;
     markerLabel: string;
+    cue: string;
   };
   readout: {
     contributions: string;
@@ -33,6 +34,8 @@ export interface Dict {
     notLive: string;
     tierGreen: string;
     tierAmber: string;
+    hasil: string;
+    hint: string;
   };
   capability: {
     heading: string;
@@ -91,6 +94,7 @@ export const DICT: Record<Locale, Dict> = {
       statement: "Insinyur spektrum frekuensi. Menulis perangkat lunak yang menjalankannya.",
       traceCaption: "368 hari terakhir · 1.015 kontribusi",
       markerLabel: "hari terpilih",
+      cue: "gulir untuk masuk",
     },
     readout: {
       contributions: "kontribusi",
@@ -107,6 +111,8 @@ export const DICT: Record<Locale, Dict> = {
       notLive: "belum online",
       tierGreen: "PUBLIK",
       tierAmber: "TERSENSOR",
+      hasil: "hasil",
+      hint: "geser · gulir untuk lanjut",
     },
     capability: {
       heading: "Matriks kapabilitas",
@@ -163,6 +169,7 @@ export const DICT: Record<Locale, Dict> = {
       statement: "A spectrum-frequency engineer. I write the software that runs it.",
       traceCaption: "Last 368 days · 1,015 contributions",
       markerLabel: "selected day",
+      cue: "scroll to enter",
     },
     readout: {
       contributions: "contributions",
@@ -179,6 +186,8 @@ export const DICT: Record<Locale, Dict> = {
       notLive: "not online",
       tierGreen: "PUBLIC",
       tierAmber: "REDACTED",
+      hasil: "result",
+      hint: "drag · scroll to continue",
     },
     capability: {
       heading: "Capability matrix",

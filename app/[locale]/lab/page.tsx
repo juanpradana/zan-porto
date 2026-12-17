@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { DICT } from "@/lib/i18n";
 import { getSite } from "@/lib/data";
 import type { Locale } from "@/lib/types";
-import { Masthead } from "@/components/masthead";
+import { Masthead } from "@/components/chrome/masthead";
 import { CommandPalette } from "@/components/command-palette";
 import { paletteItems } from "@/lib/palette";
 

@@ -1,6 +1,6 @@
 import type { Dossier } from "@/content/dossiers";
 import type { Locale } from "@/lib/types";
-import { Stamp } from "./stamp";
+import { Stamp } from "./primitives/stamp";
 
 export interface DossierCardProps {
   dossier: Dossier;
