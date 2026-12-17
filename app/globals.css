@@ -699,56 +699,70 @@
 .stamp--public { color: var(--status-live); }
 .stamp--redacted { color: var(--stamp); }
 
-/* ------------------------------------------------------------- spectrum 3d --- */
-.spec3d {
+
+/* ------------------------------------------------------------ weekly bars --- */
+.wbars {
+  margin: 0;
   display: grid;
-  gap: var(--space-3);
+  gap: var(--space-2);
+}
+
+/* Kolom seragam, tanpa perspektif. Garis dasar tegas, garis 25/50/75 samar. */
+.wbars__plot {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 3px;
+  align-items: end;
+  height: clamp(120px, 20vh, 210px);
+  border-bottom: 1px solid var(--ink);
+  background-image: linear-gradient(
+    to top,
+    var(--hairline) 0 1px,
+    transparent 1px 100%
+  );
+  background-size: 100% 25%;
+  background-position: 0 0;
+}
+
+.wbars__col {
+  display: grid;
+  align-items: end;
+  height: 100%;
   min-width: 0;
 }
 
-.spec3d__stage {
-  position: relative;
-  width: 100%;
-  height: clamp(280px, 42vw, 520px);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius-field);
-  background: var(--bg-100);
-  overflow: hidden;
-  cursor: crosshair;
-  touch-action: pan-y;
-  transition: border-color var(--dur-fast) var(--ease-out);
-}
-.spec3d__stage:focus-visible { border-color: var(--accent); }
-.spec3d__stage[data-hovering="on"] { border-color: var(--border-ui); }
-
-.spec3d__canvas {
+.wbars__bar {
   display: block;
   width: 100%;
-  height: 100%;
+  background: var(--signal);
+  opacity: 0.85;
+  border-radius: 0;
+  transition: opacity var(--dur-fast) var(--ease-out);
 }
+.wbars__col:hover .wbars__bar { opacity: 1; }
 
-.spec3d__readout {
-  position: absolute;
-  left: var(--space-4);
-  bottom: var(--space-4);
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
-  padding: var(--space-1) var(--space-3);
-  background: var(--bg-050);
-  border: 1px solid var(--border-ui);
-  border-radius: var(--radius-field);
-  pointer-events: none;
+.wbars__axis {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 3px;
 }
-
-.spec3d__value {
+.wbars__tick {
   font-family: var(--font-mono);
-  font-size: var(--text-mono-data);
-  color: var(--signal);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  overflow: visible;
 }
 
-.spec3d__hint {
+.wbars__cap {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
   color: var(--ink-faint);
+  padding-top: var(--space-1);
 }
 
 /* -------------------------------------------------------------- waterfall --- */

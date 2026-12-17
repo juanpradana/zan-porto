@@ -248,12 +248,7 @@ export default async function Home({
               </div>
             </Reveal>
             <Reveal delay={80}>
-              <Waterfall
-                series={seriesDays()}
-                languages={langs}
-                totalBytes={snapshot.languages.total_bytes}
-                labels={{ week: t.telemetry.week, lang: t.telemetry.lang }}
-              />
+              <Waterfall series={seriesDays()} labels={{ week: t.telemetry.week }} />
             </Reveal>
 
             <Reveal delay={120}>

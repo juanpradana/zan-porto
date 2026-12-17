@@ -1,7 +1,7 @@
 import { SplitText } from "@/components/motion/split-text";
 import { Counter } from "@/components/motion/counter";
 import { Marquee } from "@/components/motion/marquee";
-import { Spectrum3D } from "@/components/spectrum3d";
+import { WeeklyBars } from "@/components/artifacts/weekly-bars";
 
 export interface HeroProps {
   name: string;
@@ -65,7 +65,7 @@ export function Hero({
         </div>
 
         <div className="hero__viz">
-          <Spectrum3D series={series} ariaLabel={ariaTrace} unitLabel={unitTrace} />
+          <WeeklyBars series={series} label={ariaTrace} unit={unitTrace} />
         </div>
 
         <p className="hero__cue mono-label">
