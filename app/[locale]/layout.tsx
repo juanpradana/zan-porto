@@ -81,6 +81,15 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <body>
+        {/* Menandai bahwa JS hidup, supaya .reveal tidak menyembunyikan konten
+            sebelum IntersectionObserver sempat jalan (dan tetap terlihat
+            seluruhnya tanpa JS). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if('IntersectionObserver' in window)document.documentElement.classList.add('js')",
+          }}
+        />
         <a className="skip" href="#main">
           {safeLocale === "id" ? "Lewati ke konten" : "Skip to content"}
         </a>

@@ -177,26 +177,70 @@
 
 /* ------------------------------------------------------------------ hero --- */
 .hero {
-  padding-block: clamp(48px, 8vw, 120px) var(--section-rhythm);
-  display: grid;
-  gap: var(--space-8);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: flex;
+  min-height: 100dvh;
+  padding-block: clamp(56px, 9vh, 120px) clamp(40px, 8vh, 96px);
+  background: var(--bg-050);
 }
 
-.hero__eyebrow {
-  color: var(--accent);
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
+/* Lapisan terdalam: graticule miring — tekstur instrumen, bukan gambar. */
+.hero__pitch {
+  position: absolute;
+  inset: -20% -10% -10%;
+  z-index: -2;
+  background-image:
+    linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+  background-size: 64px 64px;
+  opacity: 0.55;
+  transform: perspective(1200px) rotateX(62deg) translateZ(-80px) scale(1.6);
+  transform-origin: 50% 100%;
+  mask-image: radial-gradient(ellipse 78% 62% at 50% 54%, #000 0%, transparent 78%);
+  pointer-events: none;
 }
-.hero__eyebrow::before {
-  content: "";
-  width: 24px;
-  height: 1px;
-  background: var(--accent);
+
+/* Cahaya amber yang jatuh dari atas — satu-satunya sumber "warna" di hero. */
+.hero__glow {
+  position: absolute;
+  left: 50%;
+  top: -28%;
+  width: min(120vw, 1400px);
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  z-index: -1;
+  background: radial-gradient(
+    circle at 50% 50%,
+    color-mix(in oklab, var(--accent) 22%, transparent) 0%,
+    color-mix(in oklab, var(--accent) 6%, transparent) 34%,
+    transparent 62%
+  );
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  width: 100%;
+  max-width: var(--content-max-ultra);
+  margin-inline: auto;
+  padding-inline: var(--page-inline);
+  display: grid;
+  align-content: space-between;
+  gap: clamp(28px, 4vh, 56px);
+}
+
+.hero__lead {
+  display: grid;
+  gap: var(--space-6);
+  justify-items: start;
 }
 
 .hero__name {
   margin: 0;
+  max-width: 14ch;
   font-family: var(--font-display);
   font-size: var(--text-display-1);
   line-height: var(--leading-display);
@@ -204,115 +248,137 @@
   font-weight: var(--weight-bold);
   font-variation-settings: "wdth" var(--wdth-display), "wght" var(--weight-bold);
   text-wrap: balance;
-  color: var(--ink);
   text-transform: uppercase;
+  color: var(--ink);
 }
 
 .hero__rule {
+  width: 100%;
   height: 1px;
+  border: 0;
+  margin: 0;
   background: linear-gradient(
     to right,
     var(--accent) 0,
-    var(--accent) 64px,
-    var(--hairline) 64px,
+    var(--accent) 72px,
+    var(--hairline) 72px,
     var(--hairline) 100%
   );
-  border: 0;
-  margin: 0;
 }
 
 .hero__statement {
   margin: 0;
-  max-width: 46ch;
+  max-width: 44ch;
   font-size: var(--text-body-lg);
   line-height: 1.5;
   color: var(--ink-muted);
   text-wrap: pretty;
 }
 
-.hero__domains {
-  color: var(--ink-faint);
+.hero__viz {
+  min-width: 0;
+  width: 100%;
 }
 
-/* ----------------------------------------------------------------- trace --- */
-.trace {
-  display: grid;
-  gap: var(--space-2);
-  position: relative;
+/* Di dalam hero, tinggi kanvas mengalah supaya seluruh hero tetap satu layar. */
+.hero__viz .spec3d__stage {
+  height: clamp(190px, 30vh, 320px);
+}
+.hero__viz .spec3d__hint {
+  display: none;
 }
 
-.trace__host {
-  position: relative;
-  height: 112px;
-  cursor: crosshair;
-  touch-action: pan-y;
-  border-radius: var(--radius-field);
-}
-@media (max-width: 479px) {
-  .trace__host { height: 88px; }
-}
-@media (min-width: 640px) and (max-width: 767px) {
-  .trace__host { height: 112px; }
-}
+/* ≥1024: dua kolom. Teks kiri, instrumen kanan — objek 3D butuh ruang,
+   kalau dibiarkan selebar halaman ia akan tampak hilang di tengah. */
 @media (min-width: 1024px) {
-  .trace__host { height: 152px; }
+  .hero__inner {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    grid-template-rows: 1fr auto;
+    align-items: center;
+    column-gap: clamp(32px, 4vw, 72px);
+  }
+  .hero__lead {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+  }
+  .hero__viz {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+  .hero__domains {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+  }
+  .hero__viz .spec3d__stage {
+    height: clamp(320px, 52vh, 560px);
+  }
+  .hero__viz .spec3d__hint {
+    display: block;
+  }
+  .hero__name {
+    font-size: clamp(2.75rem, 6vw, 6.25rem);
+  }
+  .hero__statement {
+    max-width: 34ch;
+  }
 }
 
-.trace__svg {
-  position: absolute;
-  top: 0;
-  left: 4px;
-  width: calc(100% - 8px);
-  height: 100%;
-  display: block;
-  overflow: visible;
-}
-
-.trace__cursor {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 0;
-  border-left: 1px dashed var(--border-ui);
-  pointer-events: none;
-  transition: left var(--dur-fast) var(--ease-out);
-}
-
-.trace__dot {
-  position: absolute;
-  left: 50%;
-  width: 7px;
-  height: 7px;
-  margin-left: -3.5px;
-  margin-top: -3.5px;
-  border-radius: var(--radius-pill);
-  background: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent) 20%, transparent);
-}
-.trace__dot[data-pulse="off"] {
-  background: var(--bg-050);
-  border: 1px solid var(--accent);
-}
-
-.trace__readout {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-4);
-  border-top: 1px solid var(--hairline);
-  padding-top: var(--space-2);
-}
-
-.trace__value {
+.hero__domains {
+  margin: 0;
   font-family: var(--font-mono);
-  font-size: var(--text-mono-data);
-  color: var(--accent);
+  font-size: var(--text-mono-label);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--ink-faint);
 }
 
-.trace__hint {
-  color: var(--ink-faint);
-  text-align: right;
+/* Hero bukan tinggi paksa saat layar pendek (PRD §11 aturan 1). */
+@media (max-height: 560px) {
+  .hero {
+    min-height: auto;
+    padding-block: var(--space-10) var(--space-8);
+  }
+  .hero__name { font-size: clamp(2rem, 5vw, 3.25rem); }
 }
+
+/* --------------------------------------------------------------- reveal --- */
+.reveal {
+  opacity: 1;
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------------------------------ tilt --- */
+.tilt {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --tilt-on: 0;
+  transform: perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
+  transition: transform var(--dur-fast) var(--ease-out);
+  transform-style: preserve-3d;
+  height: 100%;
+}
+
+.tilt > * { height: 100%; }
 
 /* ---------------------------------------------------------- readout strip --- */
 .readout-strip {
@@ -421,6 +487,31 @@
   gap: var(--space-3);
   margin-bottom: var(--space-8);
   flex-wrap: wrap;
+}
+
+/* Nomor bagian — kosakata instrumen, bukan hiasan: memberi posisi. */
+.section__h::before {
+  content: attr(data-n);
+  margin-right: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-label);
+  letter-spacing: var(--tracking-mono);
+  color: var(--accent);
+  vertical-align: super;
+}
+
+/* ≥1024: kepala bagian menempel, jadi pembaca selalu tahu di mana ia berada. */
+@media (min-width: 1024px) {
+  .section__head {
+    position: sticky;
+    top: calc(var(--masthead-h) + var(--space-2));
+    z-index: 5;
+    padding-block: var(--space-3);
+    margin-bottom: var(--space-6);
+    background: color-mix(in oklab, var(--bg-050) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--hairline);
+  }
 }
 
 .section__h {
@@ -679,6 +770,58 @@
 .stamp--public { color: var(--status-live); }
 .stamp--redacted { color: var(--stamp); }
 
+/* ------------------------------------------------------------- spectrum 3d --- */
+.spec3d {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.spec3d__stage {
+  position: relative;
+  width: 100%;
+  height: clamp(280px, 42vw, 520px);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-field);
+  background: var(--bg-100);
+  overflow: hidden;
+  cursor: crosshair;
+  touch-action: pan-y;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.spec3d__stage:focus-visible { border-color: var(--accent); }
+.spec3d__stage[data-hovering="on"] { border-color: var(--border-ui); }
+
+.spec3d__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.spec3d__readout {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  background: color-mix(in oklab, var(--bg-000) 78%, transparent);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-field);
+  pointer-events: none;
+}
+
+.spec3d__value {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-data);
+  color: var(--accent);
+}
+
+.spec3d__hint {
+  color: var(--ink-faint);
+}
+
 /* -------------------------------------------------------------- waterfall --- */
 .waterfall {
   display: grid;
@@ -899,15 +1042,18 @@
 
 /* ---------------------------------------------------------------- footer --- */
 .footer {
-  padding-block: var(--space-8);
   border-top: 1px solid var(--hairline);
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-label);
+}
+
+.footer__inner {
+  padding-block: var(--space-8);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-4);
   align-items: baseline;
-  color: var(--ink-faint);
-  font-family: var(--font-mono);
-  font-size: var(--text-mono-label);
 }
 .footer a {
   display: inline-flex;

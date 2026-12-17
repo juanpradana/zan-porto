@@ -15,7 +15,10 @@ import { Masthead } from "@/components/masthead";
 import { CommandPalette } from "@/components/command-palette";
 import { paletteItems } from "@/lib/palette";
 import { Rail } from "@/components/rail";
-import { Trace } from "@/components/trace";
+import { Spectrum3D } from "@/components/spectrum3d";
+import { Parallax } from "@/components/parallax";
+import { Reveal } from "@/components/reveal";
+import { TiltCard } from "@/components/tilt-card";
 import { ReadoutStrip } from "@/components/readout-strip";
 import { DossierCard } from "@/components/dossier-card";
 import { CapabilityMatrix } from "@/components/capability-matrix";
@@ -60,14 +63,17 @@ export default async function Home({
 
   const featured = featuredDossiers();
   const asOf = snapshot.generated_at;
+  const liveHosts = domains.hosts.filter(
+    (h) => h.visibility === "showcase" && h.status === 200,
+  );
 
   const railItems = [
     { id: "hero", label: "hero", n: 1 },
-    { id: "works", label: "works", n: 3 },
-    { id: "capability", label: "matrix", n: 4 },
-    { id: "telemetry", label: "telem", n: 5 },
-    { id: "instruments", label: "live", n: 6 },
-    { id: "contact", label: "kontak", n: 7 },
+    { id: "works", label: "work", n: 2 },
+    { id: "capability", label: "matrix", n: 3 },
+    { id: "telemetry", label: "telemetry", n: 4 },
+    { id: "instruments", label: "live", n: 5 },
+    { id: "contact", label: "contact", n: 6 },
   ];
 
   return (
@@ -92,129 +98,184 @@ export default async function Home({
         }
       />
 
-      <main id="main" className="wrap" style={{ display: "grid", gap: "0" }}>
-        {/* 01 — Hero */}
+      <main id="main">
+        {/* 01 — Hero: satu layar penuh */}
         <section id="hero" className="hero" aria-labelledby="hero-h">
-          <p className="hero__eyebrow mono-label" aria-hidden="true">
-            {t.hero.eyebrow}
-          </p>
-          <h1 id="hero-h" className="hero__name">{site.name}</h1>
-          <hr className="hero__rule" />
-          <p className="hero__statement">{t.hero.statement}</p>
-          <p className="hero__domains mono-label">{t.hero.domains}</p>
+          <div className="hero__pitch" aria-hidden="true" />
+          <div className="hero__glow" aria-hidden="true" />
 
-          <Trace
-            series={seriesDays()}
-            ariaLabel="Kontribusi GitHub 12 bulan terakhir, 368 hari"
-            unitLabel="kontribusi"
-          />
+          <div className="hero__inner">
+            <div className="hero__lead">
+              <h1 id="hero-h" className="hero__name">
+                {site.name}
+              </h1>
+              <hr className="hero__rule" />
+              <p className="hero__statement">{t.hero.statement}</p>
+            </div>
+
+            <Parallax speed={0.05} max={24} className="hero__viz">
+              <Spectrum3D
+                series={seriesDays()}
+                ariaLabel="Waterfall spektrum kontribusi GitHub 12 bulan terakhir, 368 hari"
+                unitLabel="kontribusi"
+              />
+            </Parallax>
+
+            <p className="hero__domains">{t.hero.domains}</p>
+          </div>
         </section>
 
         {/* 02 — Readout strip */}
-        <ReadoutStrip
-          asOf={asOf}
-          contributions={snapshot.contributions_12mo.total}
-          repos={snapshot.totals.owned}
-          languages={Object.keys(snapshot.languages.by_language).length}
-          privateRepos={snapshot.totals.owned_private}
-          labels={t.readout}
-        />
+        <div className="wrap">
+          <ReadoutStrip
+            asOf={asOf}
+            contributions={snapshot.contributions_12mo.total}
+            repos={snapshot.totals.owned}
+            languages={Object.keys(snapshot.languages.by_language).length}
+            privateRepos={snapshot.totals.owned_private}
+            labels={t.readout}
+          />
+        </div>
 
         {/* 03 — Karya terpilih */}
         <section id="works" className="section" aria-labelledby="works-h">
-          <div className="section__head">
-            <h2 id="works-h" className="section__h">{t.works.heading}</h2>
-            <div className="section__meta mono-label">
-              <span>{featured.length} {t.works.of} {DOSSIERS.length}</span>
-              <a href={`/${safeLocale}/work`} className="worklink">{t.works.viewAll} →</a>
-            </div>
-          </div>
+          <div className="wrap">
+            <Reveal>
+              <div className="section__head">
+                <h2 id="works-h" className="section__h" data-n="02">
+                  {t.works.heading}
+                </h2>
+                <div className="section__meta">
+                  <span>
+                    {featured.length} {t.works.of} {DOSSIERS.length}
+                  </span>
+                  <a href={`/${safeLocale}/work`} className="worklink">
+                    {t.works.viewAll} →
+                  </a>
+                </div>
+              </div>
+            </Reveal>
 
-          <div className="cards">
-            {featured.map((d) => (
-              <DossierCard key={d.slug} dossier={d} locale={safeLocale} />
-            ))}
+            <div className="cards">
+              {featured.map((d, i) => (
+                <Reveal key={d.slug} delay={i * 60}>
+                  <TiltCard>
+                    <DossierCard dossier={d} locale={safeLocale} />
+                  </TiltCard>
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
 
         {/* 04 — Matriks kapabilitas */}
         <section id="capability" className="section" aria-labelledby="cap-h">
-          <div className="section__head">
-            <h2 id="cap-h" className="section__h">{t.capability.heading}</h2>
-            <div className="section__meta mono-label">
-              <span>4 × 3 · {DOSSIERS.length} bukti tertaut</span>
-            </div>
+          <div className="wrap">
+            <Reveal>
+              <div className="section__head">
+                <h2 id="cap-h" className="section__h" data-n="03">
+                  {t.capability.heading}
+                </h2>
+                <div className="section__meta">
+                  <span>
+                    4 × 3 · {DOSSIERS.length} bukti tertaut
+                  </span>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={80}>
+              <CapabilityMatrix locale={safeLocale} labels={t.capability} />
+            </Reveal>
           </div>
-          <CapabilityMatrix locale={safeLocale} labels={t.capability} />
         </section>
 
         {/* 05 — Telemetri */}
         <section id="telemetry" className="section" aria-labelledby="telem-h">
-          <div className="section__head">
-            <h2 id="telem-h" className="section__h">{t.telemetry.heading}</h2>
-            <div className="section__meta mono-label">
-              <span data-asof={asOf}>{t.telemetry.source} {asOf}</span>
-            </div>
+          <div className="wrap">
+            <Reveal>
+              <div className="section__head">
+                <h2 id="telem-h" className="section__h" data-n="04">
+                  {t.telemetry.heading}
+                </h2>
+                <div className="section__meta">
+                  <span>
+                    {t.telemetry.source} {asOf}
+                  </span>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={80}>
+              <Waterfall
+                series={seriesDays()}
+                languages={langs}
+                totalBytes={snapshot.languages.total_bytes}
+                labels={{ week: t.telemetry.week, lang: t.telemetry.lang }}
+              />
+            </Reveal>
           </div>
-          <Waterfall
-            series={seriesDays()}
-            languages={langs}
-            totalBytes={snapshot.languages.total_bytes}
-            labels={{ week: t.telemetry.week, lang: t.telemetry.lang }}
-          />
         </section>
 
         {/* 06 — Instrumen live */}
         <section id="instruments" className="section" aria-labelledby="inst-h">
-          <div className="section__head">
-            <h2 id="inst-h" className="section__h">{t.instruments.heading}</h2>
-            <div className="section__meta mono-label">
-              <span data-asof={domains.generated_at}>
-                {t.instruments.probe} {domains.generated_at}
-              </span>
-            </div>
-          </div>
-
-          <div className="instruments">
-            {domains.hosts
-              .filter((h) => h.visibility === "showcase" && h.status === 200)
-              .map((h) => (
-                <a
-                  key={h.host}
-                  className="inst"
-                  href={h.final_url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span className="inst__host">{h.host}</span>
-                  <span className="inst__app">{h.app}</span>
-                  <span className="inst__meta">
-                    <span>● 200</span>
-                    <span>{h.ms} {t.instruments.ms}</span>
+          <div className="wrap">
+            <Reveal>
+              <div className="section__head">
+                <h2 id="inst-h" className="section__h" data-n="05">
+                  {t.instruments.heading}
+                </h2>
+                <div className="section__meta">
+                  <span>
+                    {t.instruments.probe} {domains.generated_at}
                   </span>
-                </a>
+                </div>
+              </div>
+            </Reveal>
+
+            <div className="instruments">
+              {liveHosts.map((h, i) => (
+                <Reveal key={h.host} delay={i * 40}>
+                  <a className="inst" href={h.final_url} target="_blank" rel="noreferrer">
+                    <span className="inst__host">{h.host}</span>
+                    <span className="inst__app">{h.app}</span>
+                    <span className="inst__meta">
+                      <span>● 200</span>
+                      <span>
+                        {h.ms} {t.instruments.ms}
+                      </span>
+                    </span>
+                  </a>
+                </Reveal>
               ))}
+            </div>
           </div>
         </section>
 
         {/* 07 — Kontak */}
         <section id="contact" className="section" aria-labelledby="contact-h">
-          <Contact
-            email={site.email}
-            github={site.github}
-            linkedin={site.linkedin}
-            labels={t.contact}
-          />
+          <div className="wrap">
+            <Reveal>
+              <Contact
+                email={site.email}
+                github={site.github}
+                linkedin={site.linkedin}
+                labels={t.contact}
+              />
+            </Reveal>
+          </div>
         </section>
       </main>
 
-      <footer className="wrap footer">
-        <span>© {new Date().getFullYear()} {site.name}</span>
-        <a href={site.github}>{t.contact.github}</a>
-        <a href={site.linkedin}>{t.contact.linkedin}</a>
-        <a href={`/${safeLocale}/colophon`}>{t.nav.colophon}</a>
-        <span className="footer__spacer" />
-        <span className="mono-label">{asOf}</span>
+      <footer className="footer">
+        <div className="wrap footer__inner">
+          <span>
+            © {new Date().getFullYear()} {site.name}
+          </span>
+          <a href={site.github}>{t.contact.github}</a>
+          <a href={site.linkedin}>{t.contact.linkedin}</a>
+          <a href={`/${safeLocale}/colophon`}>{t.nav.colophon}</a>
+          <span className="footer__spacer" />
+          <span className="mono-label">{asOf}</span>
+        </div>
       </footer>
 
       <Rail items={railItems} />
