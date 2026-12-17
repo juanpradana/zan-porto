@@ -259,9 +259,12 @@
 }
 
 .trace__svg {
-  display: block;
-  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 4px;
+  width: calc(100% - 8px);
   height: 100%;
+  display: block;
   overflow: visible;
 }
 

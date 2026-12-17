@@ -108,7 +108,9 @@ export function Trace({ series, ariaLabel, unitLabel }: TraceProps) {
 
   if (!current || !activePoint) return null;
 
-  const markerLeft = (activePoint.x / VB_W) * 100;
+  // Rasio 0..1 terhadap lebar plot. Marker diposisikan dengan calc() supaya
+  // titik pertama/terakhir tidak pernah menonjol keluar tepi (inset 4px).
+  const markerRatio = activePoint.x / VB_W;
   const markerTop = (activePoint.y / VB_H) * 100;
   const dateLabel = new Date(current.d).toLocaleDateString("id-ID", {
     day: "2-digit",
@@ -178,7 +180,7 @@ export function Trace({ series, ariaLabel, unitLabel }: TraceProps) {
         {/* Marker: HTML, bukan SVG, supaya tidak terdistorsi oleh non-uniform scale */}
         <div
           className="trace__cursor"
-          style={{ left: `${markerLeft}%` }}
+          style={{ left: `calc(4px + ${markerRatio.toFixed(6)} * (100% - 8px))` }}
           aria-hidden="true"
         >
           <span
