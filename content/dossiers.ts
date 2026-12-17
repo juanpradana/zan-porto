@@ -12,6 +12,8 @@ export interface Dossier {
   repo: string;
   live: string | null;
   featured: boolean;
+  /** Wajib untuk tier amber (PRD §16.3): apa yang tidak ditampilkan. */
+  redaksi?: { id: string; en: string };
   /** Sumber angka outcome — wajib (PRD §7.4). */
   source: Source;
 }
@@ -37,6 +39,10 @@ export const DOSSIERS: Dossier[] = [
     stack: ["ESP32-S2", "MQTTS", "Fastify", "PostgreSQL 16", "React 19"],
     repo: "prism-gate",
     live: "prism.balmonlampung.cloud",
+    redaksi: {
+      id: "Kredensial MQTT, topologi VLAN, alamat IP LAN, dan peta titik pintu.",
+      en: "MQTT credentials, VLAN topology, LAN IP addresses, and the door-point map.",
+    },
     featured: true,
     source: S,
   },
@@ -57,6 +63,10 @@ export const DOSSIERS: Dossier[] = [
     stack: ["PostGIS", "Mapbox Vector Tiles", "Fastify", "React 19"],
     repo: "KUALA-LA",
     live: "kuala.balmonlampung.cloud",
+    redaksi: {
+      id: "Nilai QoS per titik, nama pelanggan, dan batas wilayah administratif rinci.",
+      en: "Per-point QoS values, customer names, and fine-grained administrative boundaries.",
+    },
     featured: true,
     source: D,
   },
@@ -117,6 +127,10 @@ export const DOSSIERS: Dossier[] = [
     stack: ["Python", "NumPy", "ITU-R", "3GPP"],
     repo: "rf-controller-suite",
     live: null,
+    redaksi: {
+      id: "Tabel alokasi frekuensi instansi dan koordinat stasiun.",
+      en: "Agency frequency allocations and station coordinates.",
+    },
     featured: true,
     source: S,
   },
@@ -157,6 +171,10 @@ export const DOSSIERS: Dossier[] = [
     stack: ["Fastify", "PostgreSQL", "React 19", "DOCX"],
     repo: "SIMPONI",
     live: "simponi.balmonlampung.cloud",
+    redaksi: {
+      id: "Isi berita acara, nama pihak yang diperiksa, dan nomor dokumen.",
+      en: "Proceeding contents, inspected party names, and document numbers.",
+    },
     featured: false,
     source: D,
   },

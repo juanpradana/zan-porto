@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import type { Locale } from "@/lib/types";
 import { Magnetic } from "@/components/motion/magnetic";
+import { ThemeToggle } from "@/components/chrome/theme-toggle";
 
 export interface MastheadProps {
   name: string;
@@ -82,6 +83,7 @@ export function Masthead({ name, domainLine, locale, links, labels, search }: Ma
       </nav>
 
       <div className="masthead__actions">
+        <ThemeToggle label={locale === "id" ? "Ganti tema terang/gelap" : "Toggle light/dark theme"} />
         {search}
         <a
           className="locale-toggle"

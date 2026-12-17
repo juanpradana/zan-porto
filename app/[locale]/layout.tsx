@@ -76,7 +76,7 @@ export default async function RootLayout({
   return (
     <html
       lang={safeLocale}
-      data-surface="stock"
+      data-surface="field"
       className={`${archivo.variable} ${geistMono.variable} ${instrumentSerif.variable}`}
       suppressHydrationWarning
     >
@@ -87,7 +87,7 @@ export default async function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "if('IntersectionObserver' in window)document.documentElement.classList.add('js')",
+              "(function(){try{var t=localStorage.getItem('theme');if(t==='stock'||t==='field'){document.documentElement.dataset.surface=t}}catch(e){}if('IntersectionObserver' in window){document.documentElement.classList.add('js')}})()",
           }}
         />
         <a className="skip" href="#main">
