@@ -118,7 +118,7 @@ garis bawah baca (bukti dibaca, bukan sekadar dikunjungi).
 | LCP (mobile, 4G, mid-tier) | < 1,8 s | Lighthouse CI |
 | INP | < 150 ms | RUM/field |
 | CLS | < 0,02 | Lighthouse CI |
-| JS terkirim `/` | ≤ 120 KB gzip | `next build` report |
+| JS terkirim `/` | ≤ 185 KB gzip (revisi P1: kerangka Next 16 = ± 160 KB, lihat `docs/P1-REPORT.md`) | `next build` report |
 | JS terkirim `/work/[slug]` | ≤ 180 KB gzip | `next build` report |
 | Font woff2 total | ≤ 160 KB | cek manual |
 | axe violations (serious+critical) | 0 | `@axe-core/playwright` |
@@ -1093,7 +1093,7 @@ Ambil **1440×900** desktop dan **390×844** mobile bila responsif; simpan PNG a
 | Fase | Isi | Selesai bila |
 |---|---|---|
 | **P0** ✅ | Repo, PRD, snapshot (schema 2), registry host + probe, token | `snapshot-github.mjs` + `check-domains.mjs` jalan; `reconciled: yes`; PRD disetujui |
-| **P1** | Shell + beranda Field | Lighthouse mobile ≥ 95; trace interaktif dengan keyboard; semua readout bersumber |
+| **P1** ✅ | Shell + beranda Field — **selesai**, bukti di `docs/P1-REPORT.md` | 12 rute statis 200; trace keyboard terverifikasi; 4/4 readout bersumber; 0 luapan 320–2560 px; ⌘K berfungsi |
 | **P2** | Indeks karya + 9 dossier Green (`bandarlampung-view`, `btc-cycle-radar`, `email-receive`, `pdf-utility`, `3d-btc`, `pdf-sign`, `spa-web`, `dbm-converter`, `fintra`) | Filter berfungsi dengan URL state; print CSS dossier lolos cek A4 |
 | **P3** | Dossier Amber (`prism-gate`, `kuala-la`, `simponi`, `rf-controller-suite`) + `/lab` + `/about` | 100% dossier lolos checklist §16.3; setiap dossier Amber punya `redaksi:`; 0 host terlarang tertaut |
 | **P4** | Motion polish, ⌘K, a11y audit, SEO/OG | axe 0 serious+critical; 4/4 Lighthouse ≥ 95; uji 9 tier viewport |

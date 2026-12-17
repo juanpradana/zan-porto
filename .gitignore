@@ -44,3 +44,4 @@ pnpm-debug.log*
 
 # agent tooling state
 .claude-flow/
+.turbo/

@@ -1,0 +1,33 @@
+{
+  "name": "portofolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev -p 3007",
+    "build": "next build",
+    "start": "next start -p 3007",
+    "typecheck": "tsc --noEmit",
+    "audit:privacy": "node scripts/privacy-audit.mjs",
+    "data:github": "node scripts/snapshot-github.mjs",
+    "data:domains": "node scripts/check-domains.mjs",
+    "check": "npm run typecheck && npm run audit:privacy"
+  },
+  "dependencies": {
+    "motion": "15.0.3",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2"
+  }
+}
