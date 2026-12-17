@@ -1,7 +1,7 @@
 import { SplitText } from "@/components/motion/split-text";
 import { Counter } from "@/components/motion/counter";
 import { Marquee } from "@/components/motion/marquee";
-import { WeeklyBars } from "@/components/artifacts/weekly-bars";
+import { MapField } from "@/components/artifacts/mapfield";
 
 export interface HeroProps {
   name: string;
@@ -10,16 +10,18 @@ export interface HeroProps {
   domainLine: string;
   statement: string;
   facts: { label: string; value: number }[];
-  series: { d: string; n: number }[];
   marquee: string[];
   cue: string;
-  ariaTrace: string;
-  unitTrace: string;
+  mapPins: { label: string; x: number; phase: number }[];
+  mapHud: { mode: string };
 }
 
 /**
- * Scene 01 — hero satu layar: meta mono, judul dipecah per kata, pernyataan
- * serif, tiga angka dengan penggulung, instrumen 3D, dan pita host hidup.
+ * Scene 01 — hero di atas bidang 3D tanpa tepi.
+ *
+ * Teks menempati lapisan paling depan; di belakangnya lantai grid perspektif
+ * yang mengalir terus (kamera maju, pointer menggeser yaw/pitch). Tidak ada
+ * bingkai: bidangnya memenuhi layar dan tidak punya tepi.
  */
 export function Hero({
   name,
@@ -28,15 +30,18 @@ export function Hero({
   domainLine,
   statement,
   facts,
-  series,
   marquee,
   cue,
-  ariaTrace,
-  unitTrace,
+  mapPins,
+  mapHud,
 }: HeroProps) {
   return (
     <section id="hero" className="hero" aria-labelledby="hero-h">
-      <div className="hero__grid" aria-hidden="true" />
+      <div className="hero__map">
+        <MapField pins={mapPins} hud={mapHud} />
+      </div>
+
+      <div className="hero__scrim" aria-hidden="true" />
 
       <div className="hero__inner">
         <p className="hero__meta">
@@ -64,17 +69,15 @@ export function Hero({
           </dl>
         </div>
 
-        <div className="hero__viz">
-          <WeeklyBars series={series} label={ariaTrace} unit={unitTrace} />
-        </div>
-
         <p className="hero__cue mono-label">
           <span className="hero__cue-line" aria-hidden="true" />
           {cue}
         </p>
       </div>
 
-      <Marquee items={marquee} duration={48} label="Sistem yang berjalan" />
+      <div className="hero__marquee">
+        <Marquee items={marquee} duration={64} label="Sistem yang berjalan" />
+      </div>
     </section>
   );
 }

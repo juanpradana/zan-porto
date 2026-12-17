@@ -189,11 +189,15 @@
   position: relative;
   isolation: isolate;
   overflow: clip;
-  padding-block: clamp(56px, 9vh, 116px) clamp(32px, 5vh, 64px);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding-block: clamp(56px, 9vh, 116px) 0;
 }
 
 /* Grid kolom tipis — struktur terlihat, bukan hiasan. */
 .hero__grid {
+  display: none;
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -208,8 +212,48 @@
   pointer-events: none;
 }
 
+/* Bidang 3D: bukan kotak — memenuhi seluruh hero, tanpa tepi. */
+.hero__map {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse 120% 90% at 50% 46%, #000 40%, transparent 100%);
+}
+.mapfield { position: absolute; inset: 0; }
+.mapfield__canvas { display: block; width: 100%; height: 100%; }
+.mapfield__hud {
+  position: absolute;
+  left: var(--page-inline);
+  bottom: clamp(64px, 9vh, 120px);
+  display: grid;
+  gap: 2px;
+  color: var(--ink-faint);
+  pointer-events: none;
+}
+.mapfield__hud b {
+  color: var(--signal);
+  font-weight: var(--weight-medium);
+}
+
+/* Selubung tipis di belakang teks: grid tetap terlihat, huruf tetap tenang. */
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 62% 54% at 26% 46%,
+    var(--bg-050) 0%,
+    color-mix(in oklab, var(--bg-050) 78%, transparent) 46%,
+    transparent 76%
+  );
+}
+
 .hero__inner {
   position: relative;
+  z-index: 1;
+  flex: 1 0 auto;
   width: 100%;
   max-width: var(--content-max-ultra);
   margin-inline: auto;
@@ -294,6 +338,8 @@
   line-height: 1;
   color: var(--ink);
 }
+
+.hero__marquee { position: relative; z-index: 1; margin-top: auto; }
 
 .hero__viz { min-width: 0; width: 100%; margin-top: var(--space-4); }
 

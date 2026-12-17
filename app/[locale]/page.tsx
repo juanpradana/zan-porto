@@ -153,11 +153,19 @@ export default async function Home({
             { label: t.readout.repos, value: snapshot.totals.owned },
             { label: t.readout.languages, value: Object.keys(snapshot.languages.by_language).length },
           ]}
-          series={seriesDays()}
           marquee={liveHosts.map((h) => h.host)}
           cue={t.hero.cue}
-          ariaTrace="Waterfall spektrum kontribusi GitHub 12 bulan terakhir, 368 hari"
-          unitTrace="kontribusi"
+          mapPins={liveHosts.map((h, i) => ({
+            label: h.host.split(".")[0] ?? h.host,
+            x: ((i % 5) - 2) * 0.9 + (i % 2 ? 0.45 : -0.35),
+            phase: (i * 0.137) % 1,
+          }))}
+          mapHud={{
+            mode:
+              safeLocale === "id"
+                ? `${liveHosts.length} pin · bidang tanpa tepi`
+                : `${liveHosts.length} pins · edgeless plane`,
+          }}
         />
 
         <InstrumentBand items={band} asOf={asOf} />
