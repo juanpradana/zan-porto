@@ -1491,6 +1491,206 @@ html.has-cursor textarea { cursor: text; }
   .hero__cue-line { animation: none; }
 }
 
+
+/* ============================================================================
+   MODUL VISUAL (artefak) — kepadatan seperti template inspora
+   ========================================================================== */
+.band {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-ui);
+  border-block: 1px solid var(--border-ui);
+  margin-block: clamp(32px, 5vw, 72px);
+}
+@media (min-width: 900px) {
+  .band { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.art {
+  margin: 0;
+  background: var(--bg-050);
+  padding: var(--space-5) var(--space-5) var(--space-4);
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.art svg { display: block; width: 100%; height: auto; }
+
+.art__cap {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  align-items: baseline;
+}
+.art__foot { color: var(--ink-faint); }
+
+/* --- dial --- */
+.art--dial { padding-bottom: var(--space-4); }
+.art__tick { stroke: var(--hairline); stroke-width: 1; }
+.art__tick--major { stroke: var(--border-ui); stroke-width: 1.5; }
+.art__arc { stroke: var(--signal); stroke-width: 2.5; stroke-linecap: butt; }
+.art__needle { stroke: var(--ink); stroke-width: 1.5; }
+.art__hub { fill: var(--ink); }
+.art__big {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  fill: var(--ink);
+}
+
+/* --- waveform --- */
+.art--wave { padding: var(--space-6); }
+.art--wave svg { height: clamp(140px, 18vw, 220px); width: 100%; }
+.art__axis { stroke: var(--border-ui); stroke-width: 1; }
+.art__bar { stroke: var(--signal); stroke-width: 1; opacity: 0.18; }
+.art__line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.25;
+  vector-effect: non-scaling-stroke;
+}
+.art__line--soft { stroke: var(--signal); opacity: 0.75; }
+
+/* --- network --- */
+.art--net { padding: var(--space-6); }
+.art__orbit { fill: none; stroke: var(--hairline); stroke-width: 1; }
+.art__orbit--inner { stroke-dasharray: 2 5; }
+.art__link { stroke: var(--hairline); stroke-width: 1; }
+.art__apex { fill: var(--signal); }
+.art__node { fill: var(--ink); }
+.art__tiny {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ink-muted);
+}
+
+/* --- language columns --- */
+.art--spec { padding: var(--space-6); }
+.art__cols {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  align-items: end;
+  height: 200px;
+}
+.art__col {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--space-2);
+  align-items: end;
+  justify-items: center;
+  height: 100%;
+}
+.art__colval { font-size: 10px; color: var(--ink-muted); }
+.art__colbar {
+  display: block;
+  width: 100%;
+  max-width: 34px;
+  background: var(--signal);
+  align-self: end;
+}
+.art__colname {
+  font-size: 9px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+  max-height: 78px;
+  overflow: hidden;
+}
+
+/* --- bento --- */
+.bento {
+  display: grid;
+  gap: 1px;
+  background: var(--border-ui);
+  border: 1px solid var(--border-ui);
+  margin-top: var(--space-8);
+}
+@media (min-width: 900px) {
+  .bento { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+  .bento--net { grid-template-columns: minmax(0, 1fr); }
+  .bento__wide { min-width: 0; }
+}
+.bento > * { background: var(--bg-050); }
+
+
+/* --------------------------------------------------------------- poster --- */
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-ui);
+  border: 1px solid var(--border-ui);
+  position: relative;
+}
+@media (min-width: 900px) {
+  .fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.fields__label {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-050);
+  color: var(--ink-faint);
+  border-top: 1px solid var(--border-ui);
+}
+
+.poster {
+  margin: 0;
+  background: var(--bg-100);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  overflow: hidden;
+  position: relative;
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+.poster:hover { background: var(--bg-200); }
+.poster svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  grid-row: 1;
+}
+
+.poster__arc { fill: none; stroke: var(--hairline); stroke-width: 1; }
+.poster__arc--hot { stroke: var(--signal); stroke-width: 1.25; opacity: 0.85; }
+
+.poster__pin { fill: var(--ink); opacity: 0.75; }
+.poster__pin--off { opacity: 0.16; }
+.poster__trace { stroke: var(--signal); stroke-width: 1; opacity: 0.55; }
+
+.poster__cell { fill: var(--ink); opacity: 0.12; }
+.poster__cell--hot { fill: var(--signal); opacity: 0.85; }
+
+.poster__bar { fill: var(--ink); opacity: 0.72; }
+.poster__bar--hot { fill: var(--signal); opacity: 0.9; }
+
+.poster__cap {
+  display: grid;
+  gap: 2px;
+  padding: var(--space-4);
+  border-top: 1px solid var(--border-ui);
+  background: var(--bg-050);
+}
+.poster__i { color: var(--signal); }
+.poster__title {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: var(--weight-medium);
+  color: var(--ink);
+}
+.poster__sub { color: var(--ink-faint); }
+
+.section--fields { border-top: 1px solid var(--ink); }
+
 @media print {
   .masthead, .wrail, .trace__hint, .skip { display: none !important; }
   body { background: var(--bg-000); }

@@ -23,6 +23,11 @@ import { CommandPalette } from "@/components/command-palette";
 import { paletteItems } from "@/lib/palette";
 
 import { Hero } from "@/components/scenes/hero";
+import { InstrumentBand } from "@/components/scenes/instrument-band";
+import { Waveform } from "@/components/artifacts/waveform";
+import { Network } from "@/components/artifacts/network";
+import { LangSpec } from "@/components/artifacts/langspec";
+import { Fields } from "@/components/scenes/fields";
 import { WorksRail } from "@/components/scenes/works-rail";
 import { CapabilityMatrix } from "@/components/capability-matrix";
 import { Waterfall } from "@/components/waterfall";
@@ -79,6 +84,35 @@ export default async function Home({
   const t = DICT[safeLocale];
   const asOf = snapshot.generated_at;
   const featured = featuredDossiers();
+  const totalContrib = snapshot.contributions_12mo.total;
+  const owned = snapshot.totals.owned;
+  const featuredSix = featured.length;
+  const band = [
+    {
+      label: t.readout.contributions,
+      value: Math.min(1, totalContrib / 1200),
+      readout: totalContrib.toLocaleString("id-ID"),
+      footnote: "12 bulan",
+    },
+    {
+      label: t.readout.private,
+      value: snapshot.totals.owned_private / Math.max(1, owned),
+      readout: String(snapshot.totals.owned_private),
+      footnote: `dari ${owned}`,
+    },
+    {
+      label: t.readout.languages,
+      value: Math.min(1, Object.keys(snapshot.languages.by_language).length / 32),
+      readout: String(Object.keys(snapshot.languages.by_language).length),
+      footnote: "byte nyata",
+    },
+    {
+      label: "commit publik",
+      value: snapshot.contributions_12mo.commits_public / Math.max(1, totalContrib),
+      readout: String(snapshot.contributions_12mo.commits_public),
+      footnote: "sisa: privat",
+    },
+  ];
 
   return (
     <div className="shell">
@@ -126,6 +160,8 @@ export default async function Home({
           unitTrace="kontribusi"
         />
 
+        <InstrumentBand items={band} asOf={asOf} />
+
         {/* 02 */}
         <WorksRail
           dossiers={featured}
@@ -171,6 +207,32 @@ export default async function Home({
           </div>
         </section>
 
+        <section id="fields" className="section section--fields" aria-labelledby="fields-h">
+          <div className="wrap">
+            <Reveal>
+              <div className="section__head">
+                <h2 id="fields-h" className="section__h" data-n="03b">
+                  Empat bidang
+                </h2>
+                <div className="section__meta">
+                  <span>spektrum · embedded · data · kuantitatif</span>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={80}>
+              <Fields
+                heading="poster generatif — tiap pola diisi satu angka nyata dari snapshot"
+                items={[
+                  { kind: "spectrum", index: "S", title: "Spektrum", caption: "okupansi kanal", density: 0.55 },
+                  { kind: "embedded", index: "E", title: "Embedded", caption: "pin & jalur", density: 0.6 },
+                  { kind: "data", index: "D", title: "Data & GIS", caption: "matriks titik", density: 0.5 },
+                  { kind: "quant", index: "Q", title: "Kuantitatif", caption: "seri harga", density: 0.45 },
+                ]}
+              />
+            </Reveal>
+          </div>
+        </section>
+
         {/* 04 */}
         <section id="telemetry" className="section" aria-labelledby="telem-h">
           <div className="wrap">
@@ -193,6 +255,25 @@ export default async function Home({
                 labels={{ week: t.telemetry.week, lang: t.telemetry.lang }}
               />
             </Reveal>
+
+            <Reveal delay={120}>
+              <div className="bento">
+                <div className="bento__wide">
+                  <Waveform
+                    series={seriesDays()}
+                    label="gelombang 368 hari"
+                    footnote={asOf}
+                  />
+                </div>
+                <div>
+                  <LangSpec
+                    langs={langs}
+                    label={t.telemetry.lang}
+                    footnote={`${(snapshot.languages.total_bytes / 1048576).toFixed(1)} MiB`}
+                  />
+                </div>
+              </div>
+            </Reveal>
           </div>
         </section>
 
@@ -208,6 +289,16 @@ export default async function Home({
                   <span>{t.instruments.probe}</span>
                   <span>{domains.generated_at}</span>
                 </div>
+              </div>
+            </Reveal>
+
+            <Reveal delay={80}>
+              <div className="bento bento--net">
+                <Network
+                  nodes={liveHosts.map((h) => ({ host: h.host, app: h.app, ms: h.ms }))}
+                  apex={site.deploy_host}
+                  label="topologi host"
+                />
               </div>
             </Reveal>
 
