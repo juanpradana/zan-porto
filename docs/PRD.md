@@ -184,6 +184,13 @@ dokumen tersensor, bukan sebagai kotak abu-abu "private repository".
 | Rasa | instrumen, presisi, gelap, bernapas | dokumen, tenang, terbaca lama |
 | Aksen dekoratif | amber (sinyal) | amber (tinta stempel) |
 
+> **REVISI 17 Des 2026 — arah kertas editorial.** Setelah lima referensi
+> Inspora diukur (lihat `docs/P1c-PAPER.md`), seluruh situs memakai **Stock**
+> (`data-surface="stock"` di `<html>`), aksen **biru sinyal `#0000FF`**
+> (7,43:1 di atas kertas), dan `--ink-faint` naik ke `#5B635E` (5,35:1) karena
+> label mono 11–12 px gagal AA dengan nilai lama. Field tetap ada di token dan
+> bisa dihidupkan lagi per rute kalau arahnya berubah.
+
 **Penting:** Field/Stock bukan dark/light mode. Material ditentukan oleh rute,
 karena jenis kontennya berbeda. Satu-satunya toggle ada di halaman Stock
 (untuk pembaca yang butuh latar gelap saat membaca panjang), disimpan di
