@@ -60,7 +60,7 @@ harus ada tema **gelap dan terang**, dan semua halaman lengkap sampai tahap prod
 3. `.masthead__name` dengan `min-width:0` menyusut jadi < 24 px pada 768 px
    karena bersaing dengan nav → `min-width:9ch`, nav `flex:1 1 auto; min-width:0`.
 4. `privacy-audit` menangkap kata terlarang di teks **aturan** colophon
-   (kata "jabatan" di kalimat "tidak memuat …"). Diganti "posisi".
+   (satu istilah terlarang muncul di kalimat "tidak memuat …"). Diganti "posisi".
 
 ## Angka
 
