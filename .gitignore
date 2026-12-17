@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# next.js
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# lokal — JANGAN pernah di-commit
+data/private-inventory.local.json
+data/excluded.local.json
+data/privacy-terms.local.json
+.env
+.env.*
+!.env.example
+
+# vercel / deploy
+.vercel/
+
+# test / coverage
+coverage/
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# agent tooling state
+.claude-flow/

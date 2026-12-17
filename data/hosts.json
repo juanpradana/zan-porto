@@ -1,0 +1,69 @@
+{
+  "schema": "hosts/2",
+  "note": "Hanya host yang diizinkan pemilik (16 Des 2026). Layanan internal dan host yang dikecualikan sudah dihapus dari repo ini.",
+  "generated_at": "2026-12-16",
+  "edge": {
+    "farzani.my.id": "Cloudflare (nameserver ganz/kia) → origin nginx web-proxy → host.docker.internal:<port>"
+  },
+  "hosts": [
+    {
+      "host": "farzani.my.id",
+      "app": "apex — rumah portofolio",
+      "repo": null,
+      "visibility": "apex",
+      "note": "sekarang 503 halaman maintenance default proxy; target deploy"
+    },
+    {
+      "host": "pdf.farzani.my.id",
+      "app": "Secure PDF Utility Suite",
+      "repo": "juanpradana/pdf-utility",
+      "visibility": "showcase"
+    },
+    {
+      "host": "btc.farzani.my.id",
+      "app": "BTC/USDT 3D Order Flow",
+      "repo": "juanpradana/3d-btc",
+      "visibility": "showcase"
+    },
+    {
+      "host": "4btc.farzani.my.id",
+      "app": "BTC Cycle Radar",
+      "repo": "juanpradana/btc-cycle-radar",
+      "visibility": "showcase"
+    },
+    {
+      "host": "bdlcctv.farzani.my.id",
+      "app": "CCTV Bandar Lampung",
+      "repo": "juanpradana/bandarlampung-view",
+      "visibility": "showcase"
+    },
+    {
+      "host": "remail.farzani.my.id",
+      "app": "remail (email-receive API + webmail)",
+      "repo": "juanpradana/email-receive",
+      "visibility": "showcase"
+    },
+    {
+      "host": "kuala.balmonlampung.cloud",
+      "app": "KUALA — Kualitas Layanan Infrastruktur Digital",
+      "repo": "juanpradana/KUALA-LA",
+      "visibility": "showcase",
+      "url_policy": "allowed — pemilik menimbang & mengizinkan URL apa adanya (16 Des 2026)"
+    },
+    {
+      "host": "prism.balmonlampung.cloud",
+      "app": "PRISM GATE — Smart Access OS",
+      "repo": "juanpradana/prism-gate",
+      "visibility": "showcase",
+      "url_policy": "allowed — pemilik menimbang & mengizinkan URL apa adanya (16 Des 2026)"
+    },
+    {
+      "host": "simponi.balmonlampung.cloud",
+      "app": "SIMPONI — Sistem Monitoring dan Penertiban",
+      "repo": "juanpradana/SIMPONI",
+      "visibility": "showcase",
+      "url_policy": "allowed — pemilik menimbang & mengizinkan URL apa adanya (16 Des 2026)"
+    }
+  ],
+  "url_policy_note": "Tiga host memakai domain yang mengandung identitas institusi; pemilik secara eksplisit mengizinkan URL-nya tampil apa adanya. Isi halaman tetap dilarang (NIK, kredensial, koordinat, nama orang)."
+}

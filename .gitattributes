@@ -1,0 +1,9 @@
+# Normalisasi line ending — file teks memakai LF, apa pun OS-nya
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.webp binary
+*.avif binary
+*.woff2 binary
+*.ico binary

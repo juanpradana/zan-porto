@@ -1,0 +1,3338 @@
+{
+ "schema": "github-snapshot/2",
+ "generated_at": "2026-12-16",
+ "source": "GitHub REST + GraphQL (affiliation=owner,collaborator,organization_member)",
+ "identity": {
+  "login": "juanpradana",
+  "name": "Farzani Ryuga B.A.",
+  "bio": "Enigma_Algorith",
+  "location": "Lampung, Indonesia",
+  "blog": "https://www.linkedin.com/in/muhammad-juan-pradana-0868771a7/",
+  "twitter": "pradana_juan",
+  "account_created": "2017-07-27",
+  "followers": 11,
+  "following": 23
+ },
+ "totals": {
+  "repos_reachable": 149,
+  "owned": 138,
+  "owned_private": 60,
+  "owned_public": 78,
+  "collaborator_repos": 11,
+  "forks": 6,
+  "stars_on_owned": 4,
+  "first_repo": "2019-04-05"
+ },
+ "contributions_12mo": {
+  "total": 1015,
+  "commits_public": 463,
+  "restricted_private": 529,
+  "pull_requests": 1,
+  "issues": 3,
+  "series": [
+   {
+    "d": "2025-12-14",
+    "n": 0
+   },
+   {
+    "d": "2025-12-15",
+    "n": 8
+   },
+   {
+    "d": "2025-12-16",
+    "n": 35
+   },
+   {
+    "d": "2025-12-17",
+    "n": 0
+   },
+   {
+    "d": "2025-12-18",
+    "n": 12
+   },
+   {
+    "d": "2025-12-19",
+    "n": 5
+   },
+   {
+    "d": "2025-12-20",
+    "n": 0
+   },
+   {
+    "d": "2025-12-21",
+    "n": 0
+   },
+   {
+    "d": "2025-12-22",
+    "n": 0
+   },
+   {
+    "d": "2025-12-23",
+    "n": 0
+   },
+   {
+    "d": "2025-12-24",
+    "n": 0
+   },
+   {
+    "d": "2025-12-25",
+    "n": 0
+   },
+   {
+    "d": "2025-12-26",
+    "n": 0
+   },
+   {
+    "d": "2025-12-27",
+    "n": 0
+   },
+   {
+    "d": "2025-12-28",
+    "n": 0
+   },
+   {
+    "d": "2025-12-29",
+    "n": 0
+   },
+   {
+    "d": "2025-12-30",
+    "n": 0
+   },
+   {
+    "d": "2025-12-31",
+    "n": 0
+   },
+   {
+    "d": "2026-01-01",
+    "n": 0
+   },
+   {
+    "d": "2026-01-02",
+    "n": 0
+   },
+   {
+    "d": "2026-01-03",
+    "n": 0
+   },
+   {
+    "d": "2026-01-04",
+    "n": 0
+   },
+   {
+    "d": "2026-01-05",
+    "n": 0
+   },
+   {
+    "d": "2026-01-06",
+    "n": 0
+   },
+   {
+    "d": "2026-01-07",
+    "n": 0
+   },
+   {
+    "d": "2026-01-08",
+    "n": 0
+   },
+   {
+    "d": "2026-01-09",
+    "n": 0
+   },
+   {
+    "d": "2026-01-10",
+    "n": 0
+   },
+   {
+    "d": "2026-01-11",
+    "n": 0
+   },
+   {
+    "d": "2026-01-12",
+    "n": 0
+   },
+   {
+    "d": "2026-01-13",
+    "n": 0
+   },
+   {
+    "d": "2026-01-14",
+    "n": 0
+   },
+   {
+    "d": "2026-01-15",
+    "n": 0
+   },
+   {
+    "d": "2026-01-16",
+    "n": 0
+   },
+   {
+    "d": "2026-01-17",
+    "n": 0
+   },
+   {
+    "d": "2026-01-18",
+    "n": 0
+   },
+   {
+    "d": "2026-01-19",
+    "n": 0
+   },
+   {
+    "d": "2026-01-20",
+    "n": 0
+   },
+   {
+    "d": "2026-01-21",
+    "n": 0
+   },
+   {
+    "d": "2026-01-22",
+    "n": 0
+   },
+   {
+    "d": "2026-01-23",
+    "n": 0
+   },
+   {
+    "d": "2026-01-24",
+    "n": 0
+   },
+   {
+    "d": "2026-01-25",
+    "n": 0
+   },
+   {
+    "d": "2026-01-26",
+    "n": 4
+   },
+   {
+    "d": "2026-01-27",
+    "n": 0
+   },
+   {
+    "d": "2026-01-28",
+    "n": 0
+   },
+   {
+    "d": "2026-01-29",
+    "n": 0
+   },
+   {
+    "d": "2026-01-30",
+    "n": 0
+   },
+   {
+    "d": "2026-01-31",
+    "n": 0
+   },
+   {
+    "d": "2026-02-01",
+    "n": 0
+   },
+   {
+    "d": "2026-02-02",
+    "n": 0
+   },
+   {
+    "d": "2026-02-03",
+    "n": 0
+   },
+   {
+    "d": "2026-02-04",
+    "n": 0
+   },
+   {
+    "d": "2026-02-05",
+    "n": 2
+   },
+   {
+    "d": "2026-02-06",
+    "n": 0
+   },
+   {
+    "d": "2026-02-07",
+    "n": 1
+   },
+   {
+    "d": "2026-02-08",
+    "n": 5
+   },
+   {
+    "d": "2026-02-09",
+    "n": 9
+   },
+   {
+    "d": "2026-02-10",
+    "n": 6
+   },
+   {
+    "d": "2026-02-11",
+    "n": 5
+   },
+   {
+    "d": "2026-02-12",
+    "n": 7
+   },
+   {
+    "d": "2026-02-13",
+    "n": 0
+   },
+   {
+    "d": "2026-02-14",
+    "n": 30
+   },
+   {
+    "d": "2026-02-15",
+    "n": 8
+   },
+   {
+    "d": "2026-02-16",
+    "n": 16
+   },
+   {
+    "d": "2026-02-17",
+    "n": 0
+   },
+   {
+    "d": "2026-02-18",
+    "n": 7
+   },
+   {
+    "d": "2026-02-19",
+    "n": 5
+   },
+   {
+    "d": "2026-02-20",
+    "n": 0
+   },
+   {
+    "d": "2026-02-21",
+    "n": 0
+   },
+   {
+    "d": "2026-02-22",
+    "n": 3
+   },
+   {
+    "d": "2026-02-23",
+    "n": 3
+   },
+   {
+    "d": "2026-02-24",
+    "n": 0
+   },
+   {
+    "d": "2026-02-25",
+    "n": 0
+   },
+   {
+    "d": "2026-02-26",
+    "n": 0
+   },
+   {
+    "d": "2026-02-27",
+    "n": 10
+   },
+   {
+    "d": "2026-02-28",
+    "n": 17
+   },
+   {
+    "d": "2026-03-01",
+    "n": 1
+   },
+   {
+    "d": "2026-03-02",
+    "n": 0
+   },
+   {
+    "d": "2026-03-03",
+    "n": 0
+   },
+   {
+    "d": "2026-03-04",
+    "n": 0
+   },
+   {
+    "d": "2026-03-05",
+    "n": 5
+   },
+   {
+    "d": "2026-03-06",
+    "n": 0
+   },
+   {
+    "d": "2026-03-07",
+    "n": 0
+   },
+   {
+    "d": "2026-03-08",
+    "n": 0
+   },
+   {
+    "d": "2026-03-09",
+    "n": 0
+   },
+   {
+    "d": "2026-03-10",
+    "n": 7
+   },
+   {
+    "d": "2026-03-11",
+    "n": 1
+   },
+   {
+    "d": "2026-03-12",
+    "n": 0
+   },
+   {
+    "d": "2026-03-13",
+    "n": 1
+   },
+   {
+    "d": "2026-03-14",
+    "n": 0
+   },
+   {
+    "d": "2026-03-15",
+    "n": 1
+   },
+   {
+    "d": "2026-03-16",
+    "n": 0
+   },
+   {
+    "d": "2026-03-17",
+    "n": 0
+   },
+   {
+    "d": "2026-03-18",
+    "n": 0
+   },
+   {
+    "d": "2026-03-19",
+    "n": 0
+   },
+   {
+    "d": "2026-03-20",
+    "n": 0
+   },
+   {
+    "d": "2026-03-21",
+    "n": 0
+   },
+   {
+    "d": "2026-03-22",
+    "n": 0
+   },
+   {
+    "d": "2026-03-23",
+    "n": 0
+   },
+   {
+    "d": "2026-03-24",
+    "n": 0
+   },
+   {
+    "d": "2026-03-25",
+    "n": 0
+   },
+   {
+    "d": "2026-03-26",
+    "n": 0
+   },
+   {
+    "d": "2026-03-27",
+    "n": 0
+   },
+   {
+    "d": "2026-03-28",
+    "n": 0
+   },
+   {
+    "d": "2026-03-29",
+    "n": 0
+   },
+   {
+    "d": "2026-03-30",
+    "n": 0
+   },
+   {
+    "d": "2026-03-31",
+    "n": 0
+   },
+   {
+    "d": "2026-04-01",
+    "n": 0
+   },
+   {
+    "d": "2026-04-02",
+    "n": 0
+   },
+   {
+    "d": "2026-04-03",
+    "n": 18
+   },
+   {
+    "d": "2026-04-04",
+    "n": 0
+   },
+   {
+    "d": "2026-04-05",
+    "n": 0
+   },
+   {
+    "d": "2026-04-06",
+    "n": 0
+   },
+   {
+    "d": "2026-04-07",
+    "n": 0
+   },
+   {
+    "d": "2026-04-08",
+    "n": 0
+   },
+   {
+    "d": "2026-04-09",
+    "n": 0
+   },
+   {
+    "d": "2026-04-10",
+    "n": 0
+   },
+   {
+    "d": "2026-04-11",
+    "n": 0
+   },
+   {
+    "d": "2026-04-12",
+    "n": 0
+   },
+   {
+    "d": "2026-04-13",
+    "n": 0
+   },
+   {
+    "d": "2026-04-14",
+    "n": 0
+   },
+   {
+    "d": "2026-04-15",
+    "n": 0
+   },
+   {
+    "d": "2026-04-16",
+    "n": 0
+   },
+   {
+    "d": "2026-04-17",
+    "n": 0
+   },
+   {
+    "d": "2026-04-18",
+    "n": 0
+   },
+   {
+    "d": "2026-04-19",
+    "n": 0
+   },
+   {
+    "d": "2026-04-20",
+    "n": 0
+   },
+   {
+    "d": "2026-04-21",
+    "n": 0
+   },
+   {
+    "d": "2026-04-22",
+    "n": 0
+   },
+   {
+    "d": "2026-04-23",
+    "n": 0
+   },
+   {
+    "d": "2026-04-24",
+    "n": 0
+   },
+   {
+    "d": "2026-04-25",
+    "n": 0
+   },
+   {
+    "d": "2026-04-26",
+    "n": 0
+   },
+   {
+    "d": "2026-04-27",
+    "n": 0
+   },
+   {
+    "d": "2026-04-28",
+    "n": 0
+   },
+   {
+    "d": "2026-04-29",
+    "n": 0
+   },
+   {
+    "d": "2026-04-30",
+    "n": 0
+   },
+   {
+    "d": "2026-05-01",
+    "n": 0
+   },
+   {
+    "d": "2026-05-02",
+    "n": 0
+   },
+   {
+    "d": "2026-05-03",
+    "n": 0
+   },
+   {
+    "d": "2026-05-04",
+    "n": 0
+   },
+   {
+    "d": "2026-05-05",
+    "n": 0
+   },
+   {
+    "d": "2026-05-06",
+    "n": 7
+   },
+   {
+    "d": "2026-05-07",
+    "n": 11
+   },
+   {
+    "d": "2026-05-08",
+    "n": 0
+   },
+   {
+    "d": "2026-05-09",
+    "n": 53
+   },
+   {
+    "d": "2026-05-10",
+    "n": 7
+   },
+   {
+    "d": "2026-05-11",
+    "n": 0
+   },
+   {
+    "d": "2026-05-12",
+    "n": 3
+   },
+   {
+    "d": "2026-05-13",
+    "n": 1
+   },
+   {
+    "d": "2026-05-14",
+    "n": 15
+   },
+   {
+    "d": "2026-05-15",
+    "n": 12
+   },
+   {
+    "d": "2026-05-16",
+    "n": 2
+   },
+   {
+    "d": "2026-05-17",
+    "n": 0
+   },
+   {
+    "d": "2026-05-18",
+    "n": 6
+   },
+   {
+    "d": "2026-05-19",
+    "n": 18
+   },
+   {
+    "d": "2026-05-20",
+    "n": 8
+   },
+   {
+    "d": "2026-05-21",
+    "n": 23
+   },
+   {
+    "d": "2026-05-22",
+    "n": 4
+   },
+   {
+    "d": "2026-05-23",
+    "n": 0
+   },
+   {
+    "d": "2026-05-24",
+    "n": 0
+   },
+   {
+    "d": "2026-05-25",
+    "n": 1
+   },
+   {
+    "d": "2026-05-26",
+    "n": 0
+   },
+   {
+    "d": "2026-05-27",
+    "n": 0
+   },
+   {
+    "d": "2026-05-28",
+    "n": 0
+   },
+   {
+    "d": "2026-05-29",
+    "n": 1
+   },
+   {
+    "d": "2026-05-30",
+    "n": 34
+   },
+   {
+    "d": "2026-05-31",
+    "n": 21
+   },
+   {
+    "d": "2026-06-01",
+    "n": 11
+   },
+   {
+    "d": "2026-06-02",
+    "n": 16
+   },
+   {
+    "d": "2026-06-03",
+    "n": 24
+   },
+   {
+    "d": "2026-06-04",
+    "n": 7
+   },
+   {
+    "d": "2026-06-05",
+    "n": 11
+   },
+   {
+    "d": "2026-06-06",
+    "n": 2
+   },
+   {
+    "d": "2026-06-07",
+    "n": 0
+   },
+   {
+    "d": "2026-06-08",
+    "n": 10
+   },
+   {
+    "d": "2026-06-09",
+    "n": 13
+   },
+   {
+    "d": "2026-06-10",
+    "n": 4
+   },
+   {
+    "d": "2026-06-11",
+    "n": 3
+   },
+   {
+    "d": "2026-06-12",
+    "n": 1
+   },
+   {
+    "d": "2026-06-13",
+    "n": 1
+   },
+   {
+    "d": "2026-06-14",
+    "n": 0
+   },
+   {
+    "d": "2026-06-15",
+    "n": 12
+   },
+   {
+    "d": "2026-06-16",
+    "n": 12
+   },
+   {
+    "d": "2026-06-17",
+    "n": 14
+   },
+   {
+    "d": "2026-06-18",
+    "n": 20
+   },
+   {
+    "d": "2026-06-19",
+    "n": 1
+   },
+   {
+    "d": "2026-06-20",
+    "n": 0
+   },
+   {
+    "d": "2026-06-21",
+    "n": 0
+   },
+   {
+    "d": "2026-06-22",
+    "n": 28
+   },
+   {
+    "d": "2026-06-23",
+    "n": 2
+   },
+   {
+    "d": "2026-06-24",
+    "n": 9
+   },
+   {
+    "d": "2026-06-25",
+    "n": 25
+   },
+   {
+    "d": "2026-06-26",
+    "n": 18
+   },
+   {
+    "d": "2026-06-27",
+    "n": 10
+   },
+   {
+    "d": "2026-06-28",
+    "n": 6
+   },
+   {
+    "d": "2026-06-29",
+    "n": 0
+   },
+   {
+    "d": "2026-06-30",
+    "n": 1
+   },
+   {
+    "d": "2026-07-01",
+    "n": 0
+   },
+   {
+    "d": "2026-07-02",
+    "n": 2
+   },
+   {
+    "d": "2026-07-03",
+    "n": 4
+   },
+   {
+    "d": "2026-07-04",
+    "n": 2
+   },
+   {
+    "d": "2026-07-05",
+    "n": 0
+   },
+   {
+    "d": "2026-07-06",
+    "n": 16
+   },
+   {
+    "d": "2026-07-07",
+    "n": 0
+   },
+   {
+    "d": "2026-07-08",
+    "n": 4
+   },
+   {
+    "d": "2026-07-09",
+    "n": 1
+   },
+   {
+    "d": "2026-07-10",
+    "n": 0
+   },
+   {
+    "d": "2026-07-11",
+    "n": 0
+   },
+   {
+    "d": "2026-07-12",
+    "n": 0
+   },
+   {
+    "d": "2026-07-13",
+    "n": 6
+   },
+   {
+    "d": "2026-07-14",
+    "n": 0
+   },
+   {
+    "d": "2026-07-15",
+    "n": 0
+   },
+   {
+    "d": "2026-07-16",
+    "n": 0
+   },
+   {
+    "d": "2026-07-17",
+    "n": 0
+   },
+   {
+    "d": "2026-07-18",
+    "n": 0
+   },
+   {
+    "d": "2026-07-19",
+    "n": 0
+   },
+   {
+    "d": "2026-07-20",
+    "n": 0
+   },
+   {
+    "d": "2026-07-21",
+    "n": 1
+   },
+   {
+    "d": "2026-07-22",
+    "n": 0
+   },
+   {
+    "d": "2026-07-23",
+    "n": 0
+   },
+   {
+    "d": "2026-07-24",
+    "n": 0
+   },
+   {
+    "d": "2026-07-25",
+    "n": 0
+   },
+   {
+    "d": "2026-07-26",
+    "n": 0
+   },
+   {
+    "d": "2026-07-27",
+    "n": 0
+   },
+   {
+    "d": "2026-07-28",
+    "n": 1
+   },
+   {
+    "d": "2026-07-29",
+    "n": 0
+   },
+   {
+    "d": "2026-07-30",
+    "n": 0
+   },
+   {
+    "d": "2026-07-31",
+    "n": 0
+   },
+   {
+    "d": "2026-08-01",
+    "n": 0
+   },
+   {
+    "d": "2026-08-02",
+    "n": 0
+   },
+   {
+    "d": "2026-08-03",
+    "n": 1
+   },
+   {
+    "d": "2026-08-04",
+    "n": 0
+   },
+   {
+    "d": "2026-08-05",
+    "n": 0
+   },
+   {
+    "d": "2026-08-06",
+    "n": 0
+   },
+   {
+    "d": "2026-08-07",
+    "n": 0
+   },
+   {
+    "d": "2026-08-08",
+    "n": 0
+   },
+   {
+    "d": "2026-08-09",
+    "n": 0
+   },
+   {
+    "d": "2026-08-10",
+    "n": 0
+   },
+   {
+    "d": "2026-08-11",
+    "n": 0
+   },
+   {
+    "d": "2026-08-12",
+    "n": 0
+   },
+   {
+    "d": "2026-08-13",
+    "n": 0
+   },
+   {
+    "d": "2026-08-14",
+    "n": 0
+   },
+   {
+    "d": "2026-08-15",
+    "n": 0
+   },
+   {
+    "d": "2026-08-16",
+    "n": 0
+   },
+   {
+    "d": "2026-08-17",
+    "n": 0
+   },
+   {
+    "d": "2026-08-18",
+    "n": 0
+   },
+   {
+    "d": "2026-08-19",
+    "n": 0
+   },
+   {
+    "d": "2026-08-20",
+    "n": 0
+   },
+   {
+    "d": "2026-08-21",
+    "n": 0
+   },
+   {
+    "d": "2026-08-22",
+    "n": 0
+   },
+   {
+    "d": "2026-08-23",
+    "n": 0
+   },
+   {
+    "d": "2026-08-24",
+    "n": 0
+   },
+   {
+    "d": "2026-08-25",
+    "n": 0
+   },
+   {
+    "d": "2026-08-26",
+    "n": 1
+   },
+   {
+    "d": "2026-08-27",
+    "n": 0
+   },
+   {
+    "d": "2026-08-28",
+    "n": 0
+   },
+   {
+    "d": "2026-08-29",
+    "n": 0
+   },
+   {
+    "d": "2026-08-30",
+    "n": 0
+   },
+   {
+    "d": "2026-08-31",
+    "n": 0
+   },
+   {
+    "d": "2026-09-01",
+    "n": 4
+   },
+   {
+    "d": "2026-09-02",
+    "n": 2
+   },
+   {
+    "d": "2026-09-03",
+    "n": 0
+   },
+   {
+    "d": "2026-09-04",
+    "n": 0
+   },
+   {
+    "d": "2026-09-05",
+    "n": 0
+   },
+   {
+    "d": "2026-09-06",
+    "n": 0
+   },
+   {
+    "d": "2026-09-07",
+    "n": 0
+   },
+   {
+    "d": "2026-09-08",
+    "n": 0
+   },
+   {
+    "d": "2026-09-09",
+    "n": 0
+   },
+   {
+    "d": "2026-09-10",
+    "n": 0
+   },
+   {
+    "d": "2026-09-11",
+    "n": 0
+   },
+   {
+    "d": "2026-09-12",
+    "n": 0
+   },
+   {
+    "d": "2026-09-13",
+    "n": 0
+   },
+   {
+    "d": "2026-09-14",
+    "n": 0
+   },
+   {
+    "d": "2026-09-15",
+    "n": 0
+   },
+   {
+    "d": "2026-09-16",
+    "n": 0
+   },
+   {
+    "d": "2026-09-17",
+    "n": 0
+   },
+   {
+    "d": "2026-09-18",
+    "n": 0
+   },
+   {
+    "d": "2026-09-19",
+    "n": 0
+   },
+   {
+    "d": "2026-09-20",
+    "n": 0
+   },
+   {
+    "d": "2026-09-21",
+    "n": 0
+   },
+   {
+    "d": "2026-09-22",
+    "n": 0
+   },
+   {
+    "d": "2026-09-23",
+    "n": 0
+   },
+   {
+    "d": "2026-09-24",
+    "n": 0
+   },
+   {
+    "d": "2026-09-25",
+    "n": 1
+   },
+   {
+    "d": "2026-09-26",
+    "n": 0
+   },
+   {
+    "d": "2026-09-27",
+    "n": 1
+   },
+   {
+    "d": "2026-09-28",
+    "n": 0
+   },
+   {
+    "d": "2026-09-29",
+    "n": 0
+   },
+   {
+    "d": "2026-09-30",
+    "n": 1
+   },
+   {
+    "d": "2026-10-01",
+    "n": 0
+   },
+   {
+    "d": "2026-10-02",
+    "n": 2
+   },
+   {
+    "d": "2026-10-03",
+    "n": 0
+   },
+   {
+    "d": "2026-10-04",
+    "n": 0
+   },
+   {
+    "d": "2026-10-05",
+    "n": 6
+   },
+   {
+    "d": "2026-10-06",
+    "n": 0
+   },
+   {
+    "d": "2026-10-07",
+    "n": 3
+   },
+   {
+    "d": "2026-10-08",
+    "n": 2
+   },
+   {
+    "d": "2026-10-09",
+    "n": 3
+   },
+   {
+    "d": "2026-10-10",
+    "n": 0
+   },
+   {
+    "d": "2026-10-11",
+    "n": 0
+   },
+   {
+    "d": "2026-10-12",
+    "n": 3
+   },
+   {
+    "d": "2026-10-13",
+    "n": 2
+   },
+   {
+    "d": "2026-10-14",
+    "n": 0
+   },
+   {
+    "d": "2026-10-15",
+    "n": 0
+   },
+   {
+    "d": "2026-10-16",
+    "n": 0
+   },
+   {
+    "d": "2026-10-17",
+    "n": 0
+   },
+   {
+    "d": "2026-10-18",
+    "n": 0
+   },
+   {
+    "d": "2026-10-19",
+    "n": 0
+   },
+   {
+    "d": "2026-10-20",
+    "n": 0
+   },
+   {
+    "d": "2026-10-21",
+    "n": 0
+   },
+   {
+    "d": "2026-10-22",
+    "n": 0
+   },
+   {
+    "d": "2026-10-23",
+    "n": 0
+   },
+   {
+    "d": "2026-10-24",
+    "n": 0
+   },
+   {
+    "d": "2026-10-25",
+    "n": 0
+   },
+   {
+    "d": "2026-10-26",
+    "n": 0
+   },
+   {
+    "d": "2026-10-27",
+    "n": 7
+   },
+   {
+    "d": "2026-10-28",
+    "n": 11
+   },
+   {
+    "d": "2026-10-29",
+    "n": 6
+   },
+   {
+    "d": "2026-10-30",
+    "n": 10
+   },
+   {
+    "d": "2026-10-31",
+    "n": 1
+   },
+   {
+    "d": "2026-11-01",
+    "n": 0
+   },
+   {
+    "d": "2026-11-02",
+    "n": 1
+   },
+   {
+    "d": "2026-11-03",
+    "n": 0
+   },
+   {
+    "d": "2026-11-04",
+    "n": 0
+   },
+   {
+    "d": "2026-11-05",
+    "n": 0
+   },
+   {
+    "d": "2026-11-06",
+    "n": 1
+   },
+   {
+    "d": "2026-11-07",
+    "n": 0
+   },
+   {
+    "d": "2026-11-08",
+    "n": 0
+   },
+   {
+    "d": "2026-11-09",
+    "n": 0
+   },
+   {
+    "d": "2026-11-10",
+    "n": 0
+   },
+   {
+    "d": "2026-11-11",
+    "n": 9
+   },
+   {
+    "d": "2026-11-12",
+    "n": 14
+   },
+   {
+    "d": "2026-11-13",
+    "n": 14
+   },
+   {
+    "d": "2026-11-14",
+    "n": 2
+   },
+   {
+    "d": "2026-11-15",
+    "n": 0
+   },
+   {
+    "d": "2026-11-16",
+    "n": 1
+   },
+   {
+    "d": "2026-11-17",
+    "n": 0
+   },
+   {
+    "d": "2026-11-18",
+    "n": 16
+   },
+   {
+    "d": "2026-11-19",
+    "n": 4
+   },
+   {
+    "d": "2026-11-20",
+    "n": 0
+   },
+   {
+    "d": "2026-11-21",
+    "n": 0
+   },
+   {
+    "d": "2026-11-22",
+    "n": 0
+   },
+   {
+    "d": "2026-11-23",
+    "n": 0
+   },
+   {
+    "d": "2026-11-24",
+    "n": 0
+   },
+   {
+    "d": "2026-11-25",
+    "n": 9
+   },
+   {
+    "d": "2026-11-26",
+    "n": 28
+   },
+   {
+    "d": "2026-11-27",
+    "n": 10
+   },
+   {
+    "d": "2026-11-28",
+    "n": 0
+   },
+   {
+    "d": "2026-11-29",
+    "n": 7
+   },
+   {
+    "d": "2026-11-30",
+    "n": 11
+   },
+   {
+    "d": "2026-12-01",
+    "n": 5
+   },
+   {
+    "d": "2026-12-02",
+    "n": 2
+   },
+   {
+    "d": "2026-12-03",
+    "n": 11
+   },
+   {
+    "d": "2026-12-04",
+    "n": 0
+   },
+   {
+    "d": "2026-12-05",
+    "n": 7
+   },
+   {
+    "d": "2026-12-06",
+    "n": 2
+   },
+   {
+    "d": "2026-12-07",
+    "n": 3
+   },
+   {
+    "d": "2026-12-08",
+    "n": 20
+   },
+   {
+    "d": "2026-12-09",
+    "n": 2
+   },
+   {
+    "d": "2026-12-10",
+    "n": 0
+   },
+   {
+    "d": "2026-12-11",
+    "n": 0
+   },
+   {
+    "d": "2026-12-12",
+    "n": 0
+   },
+   {
+    "d": "2026-12-13",
+    "n": 0
+   },
+   {
+    "d": "2026-12-14",
+    "n": 0
+   },
+   {
+    "d": "2026-12-15",
+    "n": 3
+   },
+   {
+    "d": "2026-12-16",
+    "n": 9
+   }
+  ]
+ },
+ "languages": {
+  "scope": "132 owned repos, excluding forks",
+  "total_bytes": 65744650,
+  "by_language": {
+   "Python": 24884002,
+   "C": 23594793,
+   "TypeScript": 4211210,
+   "HTML": 3294751,
+   "JavaScript": 2139852,
+   "Makefile": 2097852,
+   "C++": 1306107,
+   "Rust": 867032,
+   "PHP": 790962,
+   "CSS": 790043,
+   "Blade": 679604,
+   "Jupyter Notebook": 482386,
+   "Batchfile": 175571,
+   "Vue": 114529,
+   "SCSS": 80796,
+   "Shell": 53569,
+   "Astro": 45746,
+   "Assembly": 38280,
+   "XS": 37024,
+   "Dockerfile": 28265,
+   "PowerShell": 26140,
+   "EJS": 4186,
+   "Mako": 1270,
+   "PLpgSQL": 680
+  }
+ },
+ "repos_public": [
+  {
+   "name": "btc-cycle-radar",
+   "private": false,
+   "fork": false,
+   "lang": "Rust",
+   "stars": 1,
+   "size_kb": 1124,
+   "created": "2026-11-26",
+   "pushed": "2026-12-16",
+   "desc": "BTC Cycle Radar — dashboard intelijen & valuasi siklus panjang Bitcoin. Backend Rust (axum, sqlx, SQLite WAL) melayani estimasi fase siklus via audit 19 indikat",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "juanpradana",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 33,
+   "created": "2021-08-25",
+   "pushed": "2026-12-16",
+   "desc": "Repository ini digunakan sebagai portofolio.",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "email-receive",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 485,
+   "created": "2026-11-18",
+   "pushed": "2026-12-09",
+   "desc": "Self-hosted REST API that receives email from Cloudflare Email Workers, stores it per tenant, and pushes signed webhooks",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "token-radar-01",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 49779,
+   "created": "2026-12-01",
+   "pushed": "2026-12-01",
+   "desc": "Quantitative token launch radar: OLS calibration on 128 comps, walk-forward Brier 0.146, ranked watchlist with confidence bands. Built by an AI agent for make.f",
+   "topics": [
+    "ai-agents",
+    "bounties",
+    "makefun",
+    "trading"
+   ],
+   "homepage": "https://make.fun/bounty/token-radar-01"
+  },
+  {
+   "name": "token-radar-makefun",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 8752,
+   "created": "2026-11-25",
+   "pushed": "2026-12-01",
+   "desc": "Institutional-grade token launch radar: OLS comps, Brier calibration, farm steps. Built by an AI agent for make.fun's “Build the best token launch radar” bounty",
+   "topics": [
+    "ai-agents",
+    "bounties",
+    "makefun",
+    "trading"
+   ],
+   "homepage": "https://make.fun/bounty/token-radar-01"
+  },
+  {
+   "name": "token-radar-radar2",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 1133,
+   "created": "2026-11-29",
+   "pushed": "2026-11-29",
+   "desc": "Calibrated token launch radar: Theil-Sen fit on 128 live peers ranks 226 pre-token DeFi protocols by implied launch value with category factors, growth/maturity",
+   "topics": [
+    "ai-agents",
+    "bounties",
+    "makefun",
+    "trading"
+   ],
+   "homepage": "https://make.fun/bounty/token-radar-01"
+  },
+  {
+   "name": "token-radar-01-entry",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 949,
+   "created": "2026-11-25",
+   "pushed": "2026-11-25",
+   "desc": "AI-built token launch radar ranking 200 pre-token DeFi protocols by implied value for make.fun's Build the best token launch radar bounty, ,325 in USDC.",
+   "topics": [
+    "ai-agents",
+    "bounties",
+    "makefun",
+    "trading"
+   ],
+   "homepage": "https://make.fun/bounty/token-radar-01"
+  },
+  {
+   "name": "3d-btc",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 82,
+   "created": "2026-11-13",
+   "pushed": "2026-11-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "pdf-utility",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 326,
+   "created": "2025-12-12",
+   "pushed": "2026-11-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "spa-web",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 160,
+   "created": "2026-11-12",
+   "pushed": "2026-11-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "bandarlampung-view",
+   "private": false,
+   "fork": false,
+   "lang": "Rust",
+   "stars": 0,
+   "size_kb": 195,
+   "created": "2026-11-11",
+   "pushed": "2026-11-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "FINTRA",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 97,
+   "created": "2026-05-30",
+   "pushed": "2026-08-18",
+   "desc": "Fintra adalah bot Telegram berbasis AI yang berfungsi sebagai asisten pencatatan keuangan pribadi sekaligus multi-user platform terbatas.",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "lampung-infra-monitor",
+   "private": false,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 167,
+   "created": "2026-06-02",
+   "pushed": "2026-06-03",
+   "desc": "Sistem Pemantauan Infrastruktur Digital Provinsi Lampung - Real-time monitoring gangguan telekomunikasi, bencana alam, dan insiden infrastruktur",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "pdf-sign",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 544,
+   "created": "2026-05-12",
+   "pushed": "2026-05-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Fresh-ARA-Candidate",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 305,
+   "created": "2026-05-06",
+   "pushed": "2026-05-10",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "MarketPulse",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 1,
+   "size_kb": 4631,
+   "created": "2026-02-05",
+   "pushed": "2026-04-03",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "adimology",
+   "private": false,
+   "fork": true,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 23922,
+   "created": "2026-02-18",
+   "pushed": "2026-02-22",
+   "desc": "Adimology Platform adalah aplikasi web yang dirancang untuk membantu investor saham dalam menganalisis target harga saham berdasarkan data transaksi broker (ban",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "fair-stock",
+   "private": false,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 76,
+   "created": "2025-12-09",
+   "pushed": "2026-02-11",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Twitter-X-Intelligence-Scraper",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 22,
+   "created": "2026-02-10",
+   "pushed": "2026-02-10",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Lampung-Digital-Resilience",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 46,
+   "created": "2026-02-09",
+   "pushed": "2026-02-09",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "uptime-monitor",
+   "private": false,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 52,
+   "created": "2025-12-11",
+   "pushed": "2025-12-19",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "CLOUD-JOURNAL-SYSTEM",
+   "private": false,
+   "fork": false,
+   "lang": "Astro",
+   "stars": 0,
+   "size_kb": 222,
+   "created": "2025-12-18",
+   "pushed": "2025-12-18",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "RF-Spectrum-Analyzer-Dashboard",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 51249,
+   "created": "2025-12-15",
+   "pushed": "2025-12-16",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "dbm-converter",
+   "private": false,
+   "fork": false,
+   "lang": "Vue",
+   "stars": 0,
+   "size_kb": 183,
+   "created": "2025-11-04",
+   "pushed": "2025-11-04",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "dca-alert",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 3913,
+   "created": "2025-05-13",
+   "pushed": "2025-05-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "stm32-microsd-spi",
+   "private": false,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 7349,
+   "created": "2025-01-23",
+   "pushed": "2025-01-23",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cc1312r1_sniffer_wmbus433_tmode",
+   "private": false,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 22,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "microsd-fatsd_CC1312R1_tirtos7_ticlang",
+   "private": false,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 599,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "nvsinternal_CC1312R1_tirtos7_ticlang",
+   "private": false,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 492,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "RTC_REQ_ASTROCASTempty_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": false,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 70,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "CC1312R1_Astronode_Astrocast",
+   "private": false,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 70,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "adcsinglechannel_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": false,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 488,
+   "created": "2025-01-22",
+   "pushed": "2025-01-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "mini-DApp",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 190,
+   "created": "2024-10-02",
+   "pushed": "2024-10-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Chainbase_Node_Tesnet",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 352,
+   "created": "2024-08-28",
+   "pushed": "2024-08-28",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "base64csvDecode",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 4,
+   "created": "2024-07-29",
+   "pushed": "2024-08-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "pySerialEpoch",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 31,
+   "created": "2024-06-19",
+   "pushed": "2024-06-19",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "hilokal-bean-claim",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 2,
+   "created": "2023-11-25",
+   "pushed": "2023-11-25",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "portoVite",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 148,
+   "created": "2023-11-24",
+   "pushed": "2023-11-24",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "raspberry-pi-monitoring-condition",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2023-10-01",
+   "pushed": "2023-10-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "data-store",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 46,
+   "created": "2023-07-24",
+   "pushed": "2023-09-12",
+   "desc": "this project used for data store carbon monitoring data (for temporary and can be enhance the features soon)",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "grafana-ubuntu",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 10,
+   "created": "2023-02-26",
+   "pushed": "2023-08-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Epever-XTRA-Raspi4B",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 313,
+   "created": "2023-07-01",
+   "pushed": "2023-08-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "a428-cicd-labs",
+   "private": false,
+   "fork": true,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 378,
+   "created": "2023-08-22",
+   "pushed": "2023-08-23",
+   "desc": "Repository untuk Kelas Belajar Implementasi CI/CD",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "simple-python-pyinstaller-app",
+   "private": false,
+   "fork": true,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 6,
+   "created": "2023-08-22",
+   "pushed": "2023-08-20",
+   "desc": "For an introductory tutorial on how to use Jenkins to build a simple Python application with PyInstaller.",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "node-red-raspi-data-logger",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 22,
+   "created": "2023-07-02",
+   "pushed": "2023-07-31",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Epever-XTRA-ESP32S3",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 2,
+   "size_kb": 325,
+   "created": "2023-03-06",
+   "pushed": "2023-07-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Dashboard-Early-Warning-System",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 513,
+   "created": "2021-11-22",
+   "pushed": "2023-07-01",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "wa-js-gpt-chat",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 11,
+   "created": "2023-03-16",
+   "pushed": "2023-03-31",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "CURD-Plus-MQTT",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 84,
+   "created": "2023-02-21",
+   "pushed": "2023-03-20",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "basicMQTT",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 4,
+   "created": "2023-02-22",
+   "pushed": "2023-02-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "zanBelajarReact",
+   "private": false,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 0,
+   "created": "2023-02-23",
+   "pushed": "2023-02-23",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "teleChatGPTOpenAI",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 2,
+   "created": "2023-01-26",
+   "pushed": "2023-01-27",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "pyProxyCombiner",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 174,
+   "created": "2022-09-08",
+   "pushed": "2022-09-12",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "learn-materialize",
+   "private": false,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 160,
+   "created": "2022-08-16",
+   "pushed": "2022-08-20",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Three-Lora-with-WifiThingspeak-Analog-Moisture-V2",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 6,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Two-Lora-with-WifiThingspeak-Analog-Moisture",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 5,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Two-Lora-with-WifiThingspeak-DHT22-V2",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 9,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Two-Lora-with-WifiThingspeak-DHT22",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 11,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32--ESP32-analog-moisture-percentage",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 4,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-analog-moistureTest",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-JSN-SR04T",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-DHT22",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 5,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-DHT11",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 4,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "This repository for ESP32 to use dht11 censor",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-Lora-e32-433t30d",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-Lora-BEE",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 5,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-Serial-Communication",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 5,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ESP32-GetLocalTime",
+   "private": false,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 2,
+   "created": "2022-03-02",
+   "pushed": "2022-03-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "VolunterPembuatanAplikasi",
+   "private": false,
+   "fork": true,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 368,
+   "created": "2021-08-25",
+   "pushed": "2022-01-13",
+   "desc": "Repository ini merupakan salah satu studi kasus dari kelas Belajar Dasar Git dengan GitHub. ",
+   "topics": [],
+   "homepage": "https://dicoding.id/a/317"
+  },
+  {
+   "name": "covidCasesInIndonesia",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 18,
+   "created": "2022-01-02",
+   "pushed": "2022-01-03",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "2SoccerBot",
+   "private": false,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 10,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "RestaurantAPPS",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 2018,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "MealAndGeoFinderAPPS",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 71,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "BookshelfAPI",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 2,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "BookShelfAPP",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "BelajarPortofolio",
+   "private": false,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 12736,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Backend-Early-Warning-System",
+   "private": false,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 42,
+   "created": "2021-11-25",
+   "pushed": "2021-12-24",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Aplikasi-Login",
+   "private": false,
+   "fork": true,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 566,
+   "created": "2021-08-26",
+   "pushed": "2021-08-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "build-web-application-with-golang",
+   "private": false,
+   "fork": true,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 38153,
+   "created": "2020-04-11",
+   "pushed": "2020-04-11",
+   "desc": "A golang ebook intro how to build a web with golang",
+   "topics": [],
+   "homepage": ""
+  }
+ ],
+ "excluded_from_public": {
+  "count": 2,
+  "rule": "nama repo yang diidentifikasi pemilik tidak dipublikasikan (lihat scripts/snapshot-github.mjs)"
+ },
+ "private_metadata_policy": "included — owner approved publishing private repo names (2026-12-16)",
+ "repos_private": [
+  {
+   "name": "PRISM_Node",
+   "private": true,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 446,
+   "created": "2026-11-26",
+   "pushed": "2026-12-16",
+   "desc": "PRISM GATE Node firmware v2 - Wemos ESP32-S2 Mini + AS608 fingerprint, Pure MQTTS QoS1/LWT, offline-first LittleFS queue, NVS + captive portal provisioning",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "prism-gate",
+   "private": true,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 406,
+   "created": "2026-11-26",
+   "pushed": "2026-12-16",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "KUALA-LA",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 2114,
+   "created": "2026-05-18",
+   "pushed": "2026-12-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "zanTV",
+   "private": true,
+   "fork": false,
+   "lang": "Rust",
+   "stars": 0,
+   "size_kb": 540,
+   "created": "2026-11-14",
+   "pushed": "2026-11-14",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "printler_accc",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 235,
+   "created": "2026-10-27",
+   "pushed": "2026-10-29",
+   "desc": "Automated Printler artist account creator: V2Ray egress rotation, real-Chrome behind Cloudflare, reCAPTCHA v2 solving via OOPIF + local vision model",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "SIMPONI",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 212749,
+   "created": "2026-05-14",
+   "pushed": "2026-10-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "idx-premarket-catalyst-signal",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 6154,
+   "created": "2026-09-01",
+   "pushed": "2026-09-01",
+   "desc": "Hermes IDX premarket catalyst research signal skill and evidence",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "idx-ara-analyzerV2",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 23264,
+   "created": "2026-06-05",
+   "pushed": "2026-07-09",
+   "desc": "IDX ARA Analyzer V2 - ML-based pattern mining untuk pump >10%",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cf-account-generator",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 63,
+   "created": "2026-07-06",
+   "pushed": "2026-07-06",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "rf-controller-suite",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 2456,
+   "created": "2026-06-22",
+   "pushed": "2026-06-26",
+   "desc": "RF Controller Suite - Spectrum Management, Link Budget, IoT Planner, EMC Assessment & more",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "idx-ara-analyzer",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 10440,
+   "created": "2026-06-01",
+   "pushed": "2026-06-04",
+   "desc": "IDX ARA Analyzer: Fresh ARA & Big Move prediction system",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "gold-analyzer",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 14747,
+   "created": "2026-06-03",
+   "pushed": "2026-06-03",
+   "desc": "Gold (XAU/USD) pattern analyzer & backtester — multi-timeframe analysis with Telegram alerts",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "wedding-invitation-platform",
+   "private": true,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 161,
+   "created": "2026-06-01",
+   "pushed": "2026-06-01",
+   "desc": "Platform undangan nikah online dengan animasi mewah",
+   "topics": [],
+   "homepage": "https://wedding-invitation-platform-rho.vercel.app"
+  },
+  {
+   "name": "new-RISFRI-1",
+   "private": true,
+   "fork": false,
+   "lang": "Blade",
+   "stars": 0,
+   "size_kb": 2251,
+   "created": "2026-01-26",
+   "pushed": "2026-01-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Risfri",
+   "private": true,
+   "fork": false,
+   "lang": "Blade",
+   "stars": 0,
+   "size_kb": 3825,
+   "created": "2026-01-26",
+   "pushed": "2026-01-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "partek",
+   "private": true,
+   "fork": false,
+   "lang": "Vue",
+   "stars": 0,
+   "size_kb": 4707,
+   "created": "2025-11-04",
+   "pushed": "2025-11-06",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "hiloClaimPrivBean",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 314,
+   "created": "2023-12-04",
+   "pushed": "2024-12-18",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "backup-farzani-online",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 1419,
+   "created": "2024-10-02",
+   "pushed": "2024-10-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Avirlink-S2-Debugger-V.2.0",
+   "private": true,
+   "fork": false,
+   "lang": "Python",
+   "stars": 0,
+   "size_kb": 39544,
+   "created": "2024-08-01",
+   "pushed": "2024-08-01",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "WMBus868_Gateway-V1.2",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 41,
+   "created": "2024-07-23",
+   "pushed": "2024-07-23",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "dummy_waterMeter868-Tx",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 19,
+   "created": "2024-07-23",
+   "pushed": "2024-07-23",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "dummy_waterMeter433-Tx",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 511,
+   "created": "2024-07-18",
+   "pushed": "2024-07-18",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "WMBus433_Gateway-V1.2",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 5179,
+   "created": "2024-04-30",
+   "pushed": "2024-07-08",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "RTC_GET_ASTROCASTempty_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 662,
+   "created": "2024-06-26",
+   "pushed": "2024-07-04",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "nvsinternal_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 492,
+   "created": "2024-06-22",
+   "pushed": "2024-06-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cc1312r1_sniffer_wmbus433",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 1571,
+   "created": "2024-03-18",
+   "pushed": "2024-06-13",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cc1312r1_sniffer_wmbus868",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 1118,
+   "created": "2024-05-14",
+   "pushed": "2024-05-24",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "learn_POSIX_Thread_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 575,
+   "created": "2024-04-29",
+   "pushed": "2024-04-29",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "learn_FreeRTOS_CC1312R1_LAUNCHXL_freertos_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 485,
+   "created": "2024-04-25",
+   "pushed": "2024-04-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "learn_tirtos_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 495,
+   "created": "2024-04-16",
+   "pushed": "2024-04-25",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "learnRTOS_Queue_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 586,
+   "created": "2024-04-24",
+   "pushed": "2024-04-25",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "WMBus868_Gateway-V1.1",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 1397,
+   "created": "2024-04-16",
+   "pushed": "2024-04-22",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "WMBus433_Gateway_Water_Meter",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 2073,
+   "created": "2024-03-27",
+   "pushed": "2024-04-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "CC1312R1_Astronode",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 2295,
+   "created": "2024-02-29",
+   "pushed": "2024-03-25",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cc1312r1_sniffer_wmbus",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 910,
+   "created": "2024-03-04",
+   "pushed": "2024-03-18",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "cc1312r1_rtc_get_astrocast",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 671,
+   "created": "2024-03-06",
+   "pushed": "2024-03-07",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "CC1312R1_astronode_BlockingMode",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 523,
+   "created": "2024-03-06",
+   "pushed": "2024-03-06",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "AvirlinkS2_AstronodeWiFi",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 9129,
+   "created": "2024-02-22",
+   "pushed": "2024-03-05",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "rfUARTBridge_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 1068,
+   "created": "2024-02-20",
+   "pushed": "2024-02-29",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "customPayload_rfPacketTx_CC1312R1_LAUNCHXL_tirtos7_gcc",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 1461,
+   "created": "2024-02-20",
+   "pushed": "2024-02-27",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "wmbusOver433rfPacketTx_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 582,
+   "created": "2024-02-26",
+   "pushed": "2024-02-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "wmbusOver433rfPacketRx_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 594,
+   "created": "2024-02-26",
+   "pushed": "2024-02-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "astronode-stm32-example-asset-master",
+   "private": true,
+   "fork": false,
+   "lang": "C",
+   "stars": 0,
+   "size_kb": 639,
+   "created": "2024-02-25",
+   "pushed": "2024-02-25",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Tx_UART_CC1312R1_LAUNCHXL_tirtos7_ticlang",
+   "private": true,
+   "fork": false,
+   "lang": "Makefile",
+   "stars": 0,
+   "size_kb": 478,
+   "created": "2024-02-19",
+   "pushed": "2024-02-19",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "data-logger-internal",
+   "private": true,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 15,
+   "created": "2023-10-01",
+   "pushed": "2023-10-01",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "System",
+   "private": true,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 146,
+   "created": "2023-01-16",
+   "pushed": "2023-09-30",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "ES-programs",
+   "private": true,
+   "fork": false,
+   "lang": "C++",
+   "stars": 0,
+   "size_kb": 76,
+   "created": "2023-09-30",
+   "pushed": "2023-09-30",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Data-Carbon-Analisis",
+   "private": true,
+   "fork": false,
+   "lang": "Jupyter Notebook",
+   "stars": 0,
+   "size_kb": 55340,
+   "created": "2023-07-30",
+   "pushed": "2023-08-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "juanpradana.github.io",
+   "private": true,
+   "fork": false,
+   "lang": "HTML",
+   "stars": 0,
+   "size_kb": 23732,
+   "created": "2019-04-05",
+   "pushed": "2023-02-26",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "waBot",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 2,
+   "created": "2022-09-19",
+   "pushed": "2022-09-21",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "reportA-tsel-API",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 35,
+   "created": "2022-06-04",
+   "pushed": "2022-08-03",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "reportA-tsel-frontend",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 2613,
+   "created": "2022-06-06",
+   "pushed": "2022-07-06",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "reportA-tsel-telegramBot",
+   "private": true,
+   "fork": false,
+   "lang": "JavaScript",
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2022-06-05",
+   "pushed": "2022-06-20",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "PUMMANoderedAndThinksboard",
+   "private": true,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 25,
+   "created": "2022-01-02",
+   "pushed": "2022-01-02",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "belejargithub",
+   "private": true,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 3,
+   "created": "2021-08-25",
+   "pushed": "2021-08-25",
+   "desc": "aku lagi elajar penggunaan github",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "MyLearnProgres",
+   "private": true,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 7,
+   "created": "2021-08-25",
+   "pushed": "2021-08-25",
+   "desc": "Repository ini berisi pengalaman belajar di Dicoding",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "Daftar-Biodata-Siswa",
+   "private": true,
+   "fork": false,
+   "lang": null,
+   "stars": 0,
+   "size_kb": 4,
+   "created": "2021-08-25",
+   "pushed": "2021-08-25",
+   "desc": "Daftar biodata siswa Dicoding Academy",
+   "topics": [],
+   "homepage": ""
+  },
+  {
+   "name": "himatro-test",
+   "private": true,
+   "fork": false,
+   "lang": "CSS",
+   "stars": 0,
+   "size_kb": 169,
+   "created": "2021-08-22",
+   "pushed": "2021-08-22",
+   "desc": "",
+   "topics": [],
+   "homepage": "himatro-test.vercel.app"
+  }
+ ],
+ "private_inventory": {
+  "file": "data/private-inventory.local.json (gitignored)",
+  "count": 60
+ }
+}

@@ -1,0 +1,307 @@
+/* ============================================================================
+   design/tokens.css — portofolio Farzani Ryuga B.A.
+   Sumber kebenaran untuk warna, tipografi, spasi, dan motion.
+
+   Semua kontras di bawah sudah dihitung terhadap latar yang dinyatakan.
+   Field = permukaan instrumen (gelap). Stock = permukaan dokumen (kertas).
+
+   Aturan: komponen hanya boleh memakai var() dari file ini. Tidak ada nilai
+   warna mentah di komponen.
+   ========================================================================== */
+
+:root {
+  /* --- Skala spasi (basis 4) ---------------------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-40: 160px;
+
+  --section-rhythm: clamp(64px, 9vw, 160px);
+  --page-inline: clamp(20px, 5vw, 64px);
+  --measure: 68ch; /* lebar baris prosa Stock, 62–72ch */
+  --measure-tight: 46ch;
+
+  /* --- Radius -------------------------------------------------------------
+     Field bersudut (instrumen). Stock sedikit lembut (kertas).              */
+  --radius-field: 2px;
+  --radius-stock: 3px;
+  --radius-pill: 999px;
+
+  /* --- Tipografi ---------------------------------------------------------- */
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-ui: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-prose: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+
+  /* Skala fluid: 360px → 1600px (sudah dihitung, bukan ditebak) */
+  --text-display-1: clamp(2.5rem, 1.121rem + 6.13vw, 7.25rem);   /*  40 → 116 */
+  --text-display-2: clamp(2rem, 1.274rem + 3.23vw, 4.5rem);      /*  32 →  72 */
+  --text-h1: clamp(1.75rem, 1.315rem + 1.94vw, 3.25rem);         /*  28 →  52 */
+  --text-h2: clamp(1.5rem, 1.246rem + 1.13vw, 2.375rem);         /*  24 →  38 */
+  --text-h3: clamp(1.188rem, 1.06rem + 0.56vw, 1.625rem);        /*  19 →  26 */
+  --text-body-lg: clamp(1.062rem, 1.008rem + 0.24vw, 1.25rem);   /*  17 →  20 */
+  --text-body: clamp(0.969rem, 0.942rem + 0.12vw, 1.062rem);     /*  15.5 → 17 */
+  --text-body-sm: clamp(0.875rem, 0.857rem + 0.08vw, 0.938rem);  /*  14 →  15 */
+  --text-mono-label: clamp(0.688rem, 0.66rem + 0.12vw, 0.781rem);/*  11 → 12.5 */
+  --text-mono-data: clamp(0.75rem, 0.714rem + 0.16vw, 0.875rem); /*  12 →  14 */
+
+  --leading-display: 0.94;
+  --leading-heading: 1.08;
+  --leading-body: 1.6;
+  --leading-prose: 1.65;
+
+  --tracking-display: -0.028em;
+  --tracking-heading: -0.012em;
+  --tracking-body: 0;
+  --tracking-mono: 0.04em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Sumbu lebar Archivo — dipakai untuk headline instrumen */
+  --wdth-display: 74;
+  --wdth-heading: 92;
+  --wdth-body: 100;
+
+  /* --- Motion ------------------------------------------------------------- */
+  --dur-instant: 80ms;
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+  --dur-trace: 900ms;
+
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-mech: cubic-bezier(0.2, 0, 0, 1);
+
+  /* --- Layout ------------------------------------------------------------- */
+  --content-max: 1240px;
+  --content-max-wide: 1360px;
+  --content-max-ultra: 1520px;
+  --masthead-h: 56px;
+  --masthead-h-compact: 44px;
+  --rail-w: 48px;
+  --tap-min: 44px;
+}
+
+/* ============================================================================
+   FIELD — permukaan instrumen
+   ========================================================================== */
+[data-surface="field"] {
+  color-scheme: dark;
+
+  --bg-000: #050606;
+  --bg-050: #080a0b;
+  --bg-100: #0f1416;
+  --bg-200: #161d1f;
+
+  --ink: #e6e4de;        /* 15.60:1 on bg-050 — AAA */
+  --ink-muted: #98a29c;  /*  7.54:1 on bg-050 — AAA */
+  --ink-faint: #7d8782;  /*  5.35:1 on bg-050 — AA  */
+  --border-ui: #5e6a63;  /*  3.51:1 on bg-050 — lolos 1.4.11 */
+  --hairline: #1e272a;   /* dekoratif saja; DILARANG jadi penanda tunggal */
+
+  --accent: #f8d866;     /* amber — 14.18:1 */
+  --accent-ink: #050606; /* teks di atas amber */
+  --link: #7f9cf5;       /* peri  —  7.53:1 */
+  --stamp: #f85d7f;      /* rose  —  6.48:1 */
+  --status-live: #6fd3c7;/* teal  — 11.16:1 */
+  --ok: #5fd68a;         /* 10.84:1 */
+  --warn: #f5b84d;       /* 11.19:1 */
+  --err: #ff8a80;        /*  8.69:1 */
+
+  --focus-ring: #f8d866;
+  --selection-bg: #f8d866;
+  --selection-ink: #050606;
+
+  --surface-raised: var(--bg-100);
+  --surface-sunken: var(--bg-000);
+
+  --shadow-card: none; /* Field memakai perubahan permukaan, bukan bayangan */
+  --shadow-none: none;
+  --overlay-scrim: rgb(5 6 6 / 0.72);
+}
+
+/* ============================================================================
+   STOCK — permukaan dokumen
+   ========================================================================== */
+[data-surface="stock"] {
+  color-scheme: light;
+
+  --bg-000: #fbf8f2;
+  --bg-050: #f2eee6;
+  --bg-100: #e8e3d8;
+  --bg-200: #dcd5c6;
+
+  --ink: #15181a;        /* 15.41:1 on bg-050 — AAA */
+  --ink-muted: #565e5a;  /*  5.77:1 on bg-050 — AA  */
+  --ink-faint: #6e7671;  /*  4.04:1 — HANYA ≥18.66px bold atau non-teks */
+  --border-ui: #7c776b;  /*  3.85:1 — lolos 1.4.11 */
+  --hairline: #d8d1c1;
+
+  --accent: #7a5a0e;     /* amber tinta — 5.51:1 */
+  --accent-ink: #fbf8f2;
+  --link: #3c51a8;       /* peri tinta  — 6.18:1 */
+  --stamp: #a32b45;      /* rose tinta  — 6.07:1 */
+  --status-live: #0b5d50;/* teal tinta  — 6.73:1 */
+  --ok: #12703a;         /* 5.33:1 */
+  --warn: #8a5200;       /* 5.52:1 */
+  --err: #b3261e;        /* 5.65:1 */
+
+  --focus-ring: #3c51a8;
+  --selection-bg: #15181a;
+  --selection-ink: #fbf8f2;
+
+  --surface-raised: var(--bg-000);
+  --surface-sunken: var(--bg-100);
+
+  /* Bayangan berlapis ditint hangat — meniru tumpukan kertas */
+  --shadow-card: 0 1px 0 rgb(90 74 48 / 0.1), 0 12px 24px -12px rgb(90 74 48 / 0.22);
+  --shadow-stack: 0 1px 0 rgb(90 74 48 / 0.08), 0 2px 0 rgb(90 74 48 / 0.06),
+    0 18px 32px -16px rgb(90 74 48 / 0.24);
+  --overlay-scrim: rgb(21 24 26 / 0.48);
+}
+
+/* ============================================================================
+   Baseline
+   ========================================================================== */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg-050);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+/* Angka: selalu tabular, selalu mono saat jadi data */
+.tabular { font-variant-numeric: tabular-nums; }
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-data);
+  letter-spacing: var(--tracking-mono);
+}
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-label);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.display-1 {
+  font-family: var(--font-display);
+  font-size: var(--text-display-1);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  font-weight: var(--weight-bold);
+  font-variation-settings: "wdth" var(--wdth-display), "wght" var(--weight-bold);
+  text-wrap: balance;
+}
+
+.display-2 {
+  font-family: var(--font-display);
+  font-size: var(--text-display-2);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-display);
+  font-weight: var(--weight-semibold);
+  font-variation-settings: "wdth" var(--wdth-heading), "wght" var(--weight-semibold);
+  text-wrap: balance;
+}
+
+/* Prosa hanya di permukaan Stock */
+[data-surface="stock"] .prose {
+  font-family: var(--font-prose);
+  font-size: clamp(1.188rem, 1.1rem + 0.4vw, 1.313rem); /* 19 → 21px */
+  line-height: var(--leading-prose);
+  max-width: var(--measure);
+  text-wrap: pretty;
+}
+
+/* ============================================================================
+   Aksesibilitas
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 1ms;
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+    --dur-trace: 1ms;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  [data-surface="field"] {
+    --ink-muted: #c3cac5;
+    --ink-faint: #aab3ad;
+    --border-ui: #8b968f;
+    --hairline: #3c4641;
+  }
+  [data-surface="stock"] {
+    --ink-muted: #3b4240;
+    --ink-faint: #4d5451;
+    --border-ui: #5a5549;
+    --hairline: #b3ab99;
+  }
+}
+
+/* Fallback bila font variabel tidak didukung: pakai lebar normal */
+@supports not (font-variation-settings: normal) {
+  .display-1,
+  .display-2 {
+    font-variation-settings: normal;
+    font-stretch: 100%;
+  }
+}
+
+/* Landscape pendek: jangan paksa hero setinggi viewport */
+@media (max-height: 500px) and (orientation: landscape) {
+  :root {
+    --masthead-h: var(--masthead-h-compact);
+    --section-rhythm: clamp(40px, 6vw, 64px);
+  }
+}
+
+/* Target sentuh */
+@media (pointer: coarse) {
+  :root { --tap-min: 44px; }
+}
