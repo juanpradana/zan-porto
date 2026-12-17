@@ -41,7 +41,7 @@ function readTokens(el: HTMLElement): Tokens {
   const cs = getComputedStyle(el);
   const get = (n: string) => cs.getPropertyValue(n).trim();
   return {
-    accent: get("--accent") || "#f8d866",
+    accent: get("--signal") || "#0000ff",
     ink: get("--ink") || "#e6e4de",
     inkFaint: get("--ink-faint") || "#7d8782",
     hairline: get("--hairline") || "#1e272a",

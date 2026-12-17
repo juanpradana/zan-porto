@@ -122,6 +122,10 @@
   --warn: #f5b84d;       /* 11.19:1 */
   --err: #ff8a80;        /*  8.69:1 */
 
+  --signal: #7f9cf5;     /* di panel gelap sinyal menyala jadi peri */
+  --signal-ink: #050606;
+  --signal-hover: #a8bcff;
+
   --focus-ring: #f8d866;
   --selection-bg: #f8d866;
   --selection-ink: #050606;
@@ -147,7 +151,7 @@
 
   --ink: #15181a;        /* 15.41:1 on bg-050 — AAA */
   --ink-muted: #565e5a;  /*  5.77:1 on bg-050 — AA  */
-  --ink-faint: #6e7671;  /*  4.04:1 — HANYA ≥18.66px bold atau non-teks */
+  --ink-faint: #5b635e;  /* 5.35:1 di atas bg-050 — label mono 11–12px lolos AA (sebelumnya #6e7671 = 4.04) */
   --border-ui: #7c776b;  /*  3.85:1 — lolos 1.4.11 */
   --hairline: #d8d1c1;
 
@@ -159,6 +163,12 @@
   --ok: #12703a;         /* 5.33:1 */
   --warn: #8a5200;       /* 5.52:1 */
   --err: #b3261e;        /* 5.65:1 */
+
+  /* Sinyal — biru elektrik, satu-satunya warna jenuh di permukaan kertas.
+     Diukur: 7.43:1 di atas bg-050, 8.59:1 untuk teks putih di atasnya. */
+  --signal: #0000ff;
+  --signal-ink: #ffffff;
+  --signal-hover: #2323d8;
 
   --focus-ring: #3c51a8;
   --selection-bg: #15181a;

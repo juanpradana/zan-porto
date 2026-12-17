@@ -76,7 +76,7 @@ export default async function RootLayout({
   return (
     <html
       lang={safeLocale}
-      data-surface="field"
+      data-surface="stock"
       className={`${archivo.variable} ${geistMono.variable} ${instrumentSerif.variable}`}
       suppressHydrationWarning
     >

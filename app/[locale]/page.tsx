@@ -99,29 +99,48 @@ export default async function Home({
       />
 
       <main id="main">
-        {/* 01 — Hero: satu layar penuh */}
+        {/* 01 — Hero editorial: judul rapat, satu aksen, satu instrumen */}
         <section id="hero" className="hero" aria-labelledby="hero-h">
-          <div className="hero__pitch" aria-hidden="true" />
-          <div className="hero__glow" aria-hidden="true" />
+          <div className="hero__grid" aria-hidden="true" />
 
           <div className="hero__inner">
-            <div className="hero__lead">
-              <h1 id="hero-h" className="hero__name">
-                {site.name}
-              </h1>
-              <hr className="hero__rule" />
+            <p className="hero__meta">
+              <span>{site.login}</span>
+              <span aria-hidden="true">·</span>
+              <span>2017 — {asOf.slice(0, 4)}</span>
+              <span aria-hidden="true">·</span>
+              <span>{t.hero.domains}</span>
+            </p>
+
+            <h1 id="hero-h" className="hero__name">
+              {site.name}
+            </h1>
+
+            <div className="hero__cols">
               <p className="hero__statement">{t.hero.statement}</p>
+              <dl className="hero__facts">
+                <div>
+                  <dt>{t.readout.contributions}</dt>
+                  <dd className="tabular">{snapshot.contributions_12mo.total.toLocaleString("id-ID")}</dd>
+                </div>
+                <div>
+                  <dt>{t.readout.repos}</dt>
+                  <dd className="tabular">{snapshot.totals.owned}</dd>
+                </div>
+                <div>
+                  <dt>{t.readout.languages}</dt>
+                  <dd className="tabular">{Object.keys(snapshot.languages.by_language).length}</dd>
+                </div>
+              </dl>
             </div>
 
-            <Parallax speed={0.05} max={24} className="hero__viz">
+            <Parallax speed={0.04} max={18} className="hero__viz">
               <Spectrum3D
                 series={seriesDays()}
                 ariaLabel="Waterfall spektrum kontribusi GitHub 12 bulan terakhir, 368 hari"
                 unitLabel="kontribusi"
               />
             </Parallax>
-
-            <p className="hero__domains">{t.hero.domains}</p>
           </div>
         </section>
 
