@@ -1253,9 +1253,11 @@ html.has-cursor textarea { cursor: text; }
   position: relative;
   border-top: 1px solid var(--ink);
   background: var(--bg-050);
-  overflow: hidden;
   width: 100%;
-  max-width: 100vw;
+  /* JANGAN taruh overflow:hidden di sini atau di .wrail__viewport:
+     ancestor dengan overflow membuat position:sticky berhenti menempel
+     ke viewport, dan seluruh rail tergulir lewat meninggalkan layar kosong.
+     Pemotongan horizontal dilakukan di .wrail__sticky dan .wrail__window. */
 }
 .wrail[data-pinned="on"] .wrail__viewport {
   height: calc(100vh + (var(--wrail-count) - 1) * 58vh);
@@ -1290,7 +1292,7 @@ html.has-cursor textarea { cursor: text; }
   color: var(--ink-muted);
 }
 .wrail__count { color: var(--signal); }
-.wrail__viewport { width: 100%; max-width: 100vw; overflow: hidden; }
+.wrail__viewport { width: 100%; }
 .wrail__sticky { width: 100%; max-width: 100vw; overflow: hidden; }
 .wrail__window { width: 100%; overflow: hidden; }
 .wrail__track {
