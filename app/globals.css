@@ -140,6 +140,19 @@
   .masthead__domains { display: none; }
 }
 
+/* Di layar sempit, pilihan bahasa tetap harus terjangkau — jangan disembunyikan
+   seperti nav; hanya jaraknya yang dirapatkan agar tidak berdesakan. */
+@media (max-width: 767px) {
+  .masthead__actions { gap: var(--space-1); margin-left: auto; }
+  .locale-toggle {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    min-height: 28px;
+    padding-inline: var(--space-1);
+  }
+}
+
 .chip {
   display: inline-flex;
   align-items: center;
@@ -1262,8 +1275,16 @@ html.has-cursor textarea { cursor: text; }
 }
 @media (max-width: 440px) {
   .masthead__actions { gap: var(--space-2); }
-  .locale-toggle { display: none; }
-  .masthead__name { max-width: 40vw; }
+  /* Pilihan bahasa tetap tampil juga di layar paling sempit. Yang mengalah
+     adalah nama situs (dipotong dengan elipsis), bukan kontrol navigasi. */
+  .locale-toggle {
+    display: inline-flex;
+    font-size: var(--text-mono-label);
+    min-height: 32px;
+    padding-inline: 2px;
+  }
+  .masthead__name { max-width: 32vw; }
+  .masthead { gap: var(--space-2); }
 }
 
 /* -------------------------------------------------------------- section nav --- */
@@ -2234,6 +2255,11 @@ body { background: var(--bg-050); color: var(--ink); }
 }
 .shot img {
   display: block;
+  /* width/height 100% saja tidak cukup: atribut width="1200" pada <img>
+     menjadi lebar intrinsik, dan tanpa max-width ia menggelembungkan
+     scrollWidth halaman di layar sempit. */
+  max-width: 100%;
+  min-width: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
