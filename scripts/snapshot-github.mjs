@@ -196,10 +196,33 @@ const privateInventory = {
 };
 
 mkdirSync(resolve(ROOT, "data"), { recursive: true });
-writeFileSync(resolve(ROOT, "data/github-snapshot.json"), JSON.stringify(publicSnapshot, null, 1));
-writeFileSync(resolve(ROOT, "data/private-inventory.local.json"), JSON.stringify(privateInventory, null, 1));
+
+const PUBLIC_OUT = resolve(ROOT, "data/github-snapshot.json");
+const nextJson = JSON.stringify(publicSnapshot, null, 1);
+
+/** Isi tanpa `generated_at` — dipakai untuk memutuskan perlu-tulis-ulang.
+ *  Tanpa ini, setiap run menghasilkan diff tanggal dan memicu commit kosong. */
+function stable(doc) {
+  const copy = JSON.parse(typeof doc === "string" ? doc : JSON.stringify(doc));
+  delete copy.generated_at;
+  return JSON.stringify(copy);
+}
+
+let previous = null;
+try {
+  previous = readFileSync(PUBLIC_OUT, "utf8");
+} catch {
+  previous = null;
+}
+
+const unchanged = previous !== null && stable(previous) === stable(nextJson);
+if (!unchanged) {
+  writeFileSync(PUBLIC_OUT, nextJson);
+  writeFileSync(resolve(ROOT, "data/private-inventory.local.json"), JSON.stringify(privateInventory, null, 1));
+}
 
 const leak = JSON.stringify(publicSnapshot).match(/private_inventory/gi)?.length || 0;
+console.log(unchanged ? "file: tidak berubah (isi sama, tanggal diabaikan)" : "file: diperbarui");
 console.log(
   `snapshot: ${publicSnapshot.totals.owned_public} public · ${publicSnapshot.totals.owned_private} private (` +
     `${INCLUDE_PRIVATE_METADATA ? "names included" : "names withheld"}) · ` +

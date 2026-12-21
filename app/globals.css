@@ -1156,7 +1156,12 @@ html.has-cursor textarea { cursor: text; }
   z-index: 200;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 180ms linear;
+  /* Hanya opacity yang ditransisikan. Kalau `transform` ikut bertransisi,
+     posisi baru menyusul belakangan — itu menambah delay di atas interpolasi. */
+  transition: opacity 120ms linear;
+  will-change: transform;
+  contain: layout paint;
+  backface-visibility: hidden;
 }
 .cursor[data-visible="on"] { opacity: 1; }
 .cursor__ring {

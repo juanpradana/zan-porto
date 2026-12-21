@@ -17,43 +17,44 @@ export function Cursor() {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!fine || reduced) return;
 
-    let x = window.innerWidth / 2;
-    let y = window.innerHeight / 2;
-    let tx = x;
-    let ty = y;
-    let raf = 0;
+    const el = dot.current;
+    if (!el) return;
 
-    const paint = () => {
-      raf = 0;
-      const el = dot.current;
-      if (!el) return;
-      x += (tx - x) * 0.18;
-      y += (ty - y) * 0.18;
-      el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
-      if (Math.abs(tx - x) > 0.2 || Math.abs(ty - y) > 0.2) {
-        raf = requestAnimationFrame(paint);
-      }
-    };
-    const kick = () => {
-      if (!raf) raf = requestAnimationFrame(paint);
-    };
+    // 1:1 dengan pointer. Versi lama menahan posisi dengan faktor interpolasi
+    // per frame, sehingga titik tertinggal ~5 frame — itu yang terasa sebagai
+    // delay, karena kursor sistem sudah disembunyikan lewat .has-cursor.
+    el.style.transform = `translate3d(${window.innerWidth / 2}px, ${window.innerHeight / 2}px, 0) translate(-50%, -50%)`;
+
+    let shown = false;
+    let last = "idle" as "idle" | "link" | "read";
 
     const move = (e: PointerEvent) => {
-      tx = e.clientX;
-      ty = e.clientY;
-      setVisible(true);
+      el.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+
+      if (!shown) {
+        shown = true;
+        setVisible(true);
+      }
+
       const t = (e.target as HTMLElement | null)?.closest?.("[data-cursor]");
       const m = t?.getAttribute("data-cursor");
-      setMode(m === "link" || m === "read" ? m : "idle");
-      kick();
+      const next: "idle" | "link" | "read" = m === "link" || m === "read" ? m : "idle";
+
+      // setMode hanya saat berubah: tidak ada render ulang di tiap gerakan.
+      if (next !== last) {
+        last = next;
+        setMode(next);
+      }
     };
-    const leave = () => setVisible(false);
+    const leave = () => {
+      shown = false;
+      setVisible(false);
+    };
 
     window.addEventListener("pointermove", move, { passive: true });
     window.addEventListener("pointerleave", leave);
     document.documentElement.classList.add("has-cursor");
     return () => {
-      if (raf) cancelAnimationFrame(raf);
       window.removeEventListener("pointermove", move);
       window.removeEventListener("pointerleave", leave);
       document.documentElement.classList.remove("has-cursor");
@@ -69,7 +70,6 @@ export function Cursor() {
       data-visible={visible ? "on" : "off"}
     >
       <span className="cursor__ring" />
-      <span className="cursor__label">buka</span>
     </div>
   );
 }

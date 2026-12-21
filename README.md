@@ -197,3 +197,24 @@ Karena itu, di balik proxy:
   nginx di atas).
 - Tanpa HTTPS, service worker tidak aktif di browser; situs tetap berfungsi
   normal tanpa mode offline.
+## Sinkronisasi data otomatis
+
+Angka di situs berasal dari dua snapshot: `data/github-snapshot.json`
+(kontribusi, repo, bahasa) dan `data/domains.json` (status + judul 9 host).
+Keduanya digenregasi oleh skrip:
+
+```bash
+npm run data:github    # butuh gh auth login (scopes: repo, read:org)
+npm run data:domains   # probe HTTPS semua host
+```
+
+Jadwal harian dijalankan oleh cronjob Hermes **zan-porto snapshot sync**
+(hari ini 05:00) yang mem-panggil `scripts/refresh-deploy.sh`:
+
+1. snapshot GitHub + probe host
+2. bandingkan isi (tanggal & latency diabaikan — tidak memicu commit kosong)
+3. jika berubah: `tsc` + `privacy-audit`, commit, push ke `juanpradana/zan-porto`
+4. build ulang & restart container di server lewat SSH key (tanpa password)
+
+Server selalu menampilkan `as of <tanggal snapshot>` di samping angkanya,
+jadi kalau sinkron telat, situsnya tetap jujur soal usianya.

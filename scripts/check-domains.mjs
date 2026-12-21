@@ -36,10 +36,12 @@ async function probe(host) {
       title,
       server: res.headers.get("server") || null,
       cf_ray: Boolean(res.headers.get("cf-ray")),
-      ms: Date.now() - t0,
+      // dibulatkan ke 50 ms: latency memang berubah tiap probe, dan angka
+      // mentahnya membuat diff harian selalu "berubah" padahal isinya sama.
+      ms: Math.round((Date.now() - t0) / 50) * 50,
     };
   } catch (err) {
-    return { status: 0, error: String(err?.cause?.code || err?.name || err).slice(0, 60), ms: Date.now() - t0 };
+    return { status: 0, error: String(err?.cause?.code || err?.name || err).slice(0, 60), ms: Math.round((Date.now() - t0) / 50) * 50 };
   }
 }
 
@@ -78,14 +80,40 @@ const snapshot = {
 };
 
 const s = snapshot.summary;
-// every checked host is either reachable (200-3xx), the apex still parked, or unresolved
+// reachable = semua host 200-3xx (showcase + apex yang sudah live).
+// showcase + apex_live harus menutupi semua reachable, kecuali apex masih
+// diparkir (apex_broken) atau tak tercapai (unresolved).
+const apexLive = s.apex - s.apex_broken;
 const reconciled = s.reachable + s.apex_broken + s.unresolved === s.hosts_checked;
-const bucketOk = s.reachable === s.showcase;
+const bucketOk = s.reachable === s.showcase + apexLive;
 
-writeFileSync(resolve(ROOT, "data/domains.json"), JSON.stringify(snapshot, null, 1));
+const OUT = resolve(ROOT, "data/domains.json");
+const next = JSON.stringify(snapshot, null, 1);
+
+/** Bandingkan tanpa generated_at dan tanpa latency, supaya probe harian yang
+ *  hasilnya sama tidak menghasilkan commit kosong. */
+function stable(doc) {
+  if (!doc) return null;
+  const copy = JSON.parse(typeof doc === "string" ? doc : JSON.stringify(doc));
+  delete copy.generated_at;
+  for (const h of copy.hosts ?? []) delete h.ms;
+  return JSON.stringify(copy);
+}
+
+let previous = null;
+try {
+  previous = readFileSync(OUT, "utf8");
+} catch {
+  previous = null;
+}
+
+const unchanged = previous !== null && stable(previous) === stable(next);
+if (!unchanged) writeFileSync(OUT, next);
+
 console.log(
   `\n${s.reachable}/${s.hosts_checked} reachable · ${s.showcase} showcase · ` +
-    `apex=${s.apex} (${s.apex_broken} belum live) · ${s.unresolved} unresolved` +
-    `\nreconciled: ${reconciled && bucketOk ? "yes" : "NO — fix the buckets before trusting these numbers"}`
+    `apex=${s.apex} (${apexLive} live, ${s.apex_broken} belum) · ${s.unresolved} unresolved` +
+    `\nreconciled: ${reconciled && bucketOk ? "yes" : "NO — fix the buckets before trusting these numbers"}` +
+    `\nfile: ${unchanged ? "tidak berubah (isi sama, latency diabaikan)" : "diperbarui"}`,
 );
-if (!(reconciled && bucketOk)) process.exitCode = 1;
+if (!reconciled || !bucketOk) process.exitCode = 1;
