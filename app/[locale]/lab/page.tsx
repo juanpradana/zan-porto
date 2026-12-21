@@ -16,7 +16,14 @@ import { ARSIP } from "@/lib/content";
 
 const site = getSite();
 
-export const metadata: Metadata = { title: "Lab" };
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return { title: locale === "en" ? "Lab" : "Lab" };
+}
 
 export function generateStaticParams() {
   return [{ locale: "id" }, { locale: "en" }];

@@ -17,7 +17,14 @@ import { WorkIndex } from "@/components/scenes/work-index";
 
 const site = getSite();
 
-export const metadata: Metadata = { title: "Karya" };
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return { title: locale === "en" ? "Work" : "Karya" };
+}
 
 export function generateStaticParams() {
   return [{ locale: "id" }, { locale: "en" }];

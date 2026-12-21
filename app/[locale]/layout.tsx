@@ -30,50 +30,77 @@ const instrumentSerif = Instrument_Serif({
 
 const site = getSite();
 
-export const metadata: Metadata = {
-  metadataBase: new URL(`https://${site.deploy_host}`),
-  title: {
-    default: `${site.name} — portofolio`,
-    template: `%s · ${site.name}`,
+const META = {
+  id: {
+    description:
+      "Insinyur spektrum frekuensi, embedded, sistem data, riset kuantitatif. Setiap angka di situs ini membawa sumber dan tanggal.",
+    ogDescription: "Instrumen yang mengukur dirinya sendiri.",
+    title: "portofolio",
+    ogLocale: "id_ID",
   },
-  description:
-    "Insinyur spektrum frekuensi, embedded, sistem data, riset kuantitatif. Setiap angka di situs ini membawa sumber dan tanggal.",
-  authors: [{ name: site.name, url: site.github }],
-  openGraph: {
-    type: "website",
-    siteName: site.name,
-    title: `${site.name} — portofolio`,
-    description: "Instrumen yang mengukur dirinya sendiri.",
-    locale: "id_ID",
-    images: [
-      {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Farzani Ryuga B.A. — portofolio",
-      },
-    ],
+  en: {
+    description:
+      "Spectrum-frequency engineer, embedded, data systems, quantitative research. Every number on this site carries a source and a date.",
+    ogDescription: "An instrument that measures itself.",
+    title: "portfolio",
+    ogLocale: "en_US",
   },
-  robots: { index: true, follow: true },
-  icons: {
-    icon: [
-      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
-    ],
-    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
-    shortcut: [{ url: "/favicon.ico" }],
-  },
-  manifest: "/manifest.webmanifest",
-  appleWebApp: {
-    capable: true,
-    title: "Farzani",
-    statusBarStyle: "black-translucent",
-  },
-  formatDetection: { telephone: false, address: false, email: false },
-  alternates: {
-    languages: { id: "/id", en: "/en" },
-  },
-};
+} as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const l: Locale = locale === "en" ? "en" : "id";
+  const m = META[l];
+
+  return {
+    metadataBase: new URL(`https://${site.deploy_host}`),
+    title: {
+      default: `${site.name} — ${m.title}`,
+      template: `%s · ${site.name}`,
+    },
+    description: m.description,
+    authors: [{ name: site.name, url: site.github }],
+    openGraph: {
+      type: "website",
+      siteName: site.name,
+      title: `${site.name} — ${m.title}`,
+      description: m.ogDescription,
+      locale: m.ogLocale,
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          alt: `${site.name} — ${m.title}`,
+        },
+      ],
+    },
+    robots: { index: true, follow: true },
+    icons: {
+      icon: [
+        { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+        { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      ],
+      apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+      shortcut: [{ url: "/favicon.ico" }],
+    },
+    manifest: "/manifest.webmanifest",
+    appleWebApp: {
+      capable: true,
+      title: "Farzani",
+      statusBarStyle: "black-translucent",
+    },
+    formatDetection: { telephone: false, address: false, email: false },
+    alternates: {
+      canonical: `/${l}`,
+      languages: { id: "/id", en: "/en" },
+    },
+  };
+}
 
 export const viewport: Viewport = {
   themeColor: "#080A0B",

@@ -20,7 +20,14 @@ import { FIELDS, PROFILE } from "@/lib/content";
 
 const snapshot = getSnapshot();
 
-export const metadata: Metadata = { title: "Tentang" };
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return { title: locale === "en" ? "About" : "Tentang" };
+}
 
 export function generateStaticParams() {
   return [{ locale: "id" }, { locale: "en" }];
@@ -118,7 +125,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         </div>
       </footer>
 
-      <SectionNav items={[{ id: "about", label: "tentang", n: "04" }]} />
+      <SectionNav items={[{ id: "about", label: l === "id" ? "tentang" : "about", n: "04" }]} />
     </div>
   );
 }

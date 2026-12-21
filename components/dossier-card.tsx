@@ -15,6 +15,10 @@ export function DossierCard({ dossier, locale, href }: DossierCardProps) {
   const problem = dossier.problem[locale];
   const outcome = dossier.outcome[locale];
   const liveUrl = dossier.live ? `https://${dossier.live}` : undefined;
+  const L =
+    locale === "id"
+      ? { outcome: "hasil", live: "berjalan", offline: "belum online", stack: "tumpukan teknologi" }
+      : { outcome: "outcome", live: "live", offline: "not online yet", stack: "tech stack" };
   const inner = (
     <>
       <div className="card__top">
@@ -27,11 +31,11 @@ export function DossierCard({ dossier, locale, href }: DossierCardProps) {
       <p className="card__problem">{problem}</p>
 
       <p className="card__outcome" data-source={dossier.source}>
-        <span className="mono-label">hasil</span>
+        <span className="mono-label">{L.outcome}</span>
         {outcome}
       </p>
 
-      <ul className="card__stack" aria-label="stack">
+      <ul className="card__stack" aria-label={L.stack}>
         {dossier.stack.map((s) => (
           <li key={s}>{s}</li>
         ))}
@@ -45,7 +49,7 @@ export function DossierCard({ dossier, locale, href }: DossierCardProps) {
           rel={liveUrl ? "noreferrer" : undefined}
         >
           <span className="card__dot" aria-hidden="true" />
-          {liveUrl ? "berjalan" : "belum online"}
+          {liveUrl ? L.live : L.offline}
         </a>
         <span className="mono-label card__repo">{dossier.repo}</span>
       </div>

@@ -18,6 +18,8 @@ export interface WorksRailProps {
     of: string;
     viewAll: string;
     hint: string;
+    heading: string;
+    notLive: string;
   };
   hrefAll: string;
 }
@@ -53,7 +55,7 @@ export function WorksRail({ dossiers, locale, labels, hrefAll }: WorksRailProps)
         <div className="wrail__sticky">
           <div className="wrail__head">
             <h2 id="works-h" className="section__h" data-n="02">
-              Karya terpilih
+              {labels.heading}
             </h2>
             <div className="wrail__meta">
               <span className="mono-label">
@@ -117,7 +119,7 @@ export function WorksRail({ dossiers, locale, labels, hrefAll }: WorksRailProps)
                           {d.live}
                         </a>
                       ) : (
-                        <span className="wcard__offline mono-label">belum online</span>
+                        <span className="wcard__offline mono-label">{labels.notLive}</span>
                       )}
                     </div>
                   </article>

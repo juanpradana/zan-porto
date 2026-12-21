@@ -88,7 +88,16 @@ export function Masthead({ name, domainLine, locale, links, labels, search }: Ma
         <a
           className="locale-toggle"
           href={`/${otherLocale}`}
-          aria-label={`Ganti bahasa ke ${otherLocale.toUpperCase()}`}
+          aria-label={
+            locale === "id"
+              ? `Ganti bahasa ke ${otherLocale.toUpperCase()}`
+              : `Switch language to ${otherLocale.toUpperCase()}`
+          }
+          hrefLang={otherLocale}
+          onClick={() => {
+            // Simpan pilihan eksplisit supaya middleware tidak menimpanya lagi.
+            document.cookie = `NEXT_LOCALE=${otherLocale}; path=/; max-age=31536000; samesite=lax`;
+          }}
           data-cursor="link"
         >
           {labels.id}<span aria-hidden="true">/</span>{labels.en}

@@ -12,6 +12,7 @@ export interface HeroProps {
   facts: { label: string; value: number }[];
   marquee: string[];
   cue: string;
+  marqueeLabel: string;
   mapPins: { label: string; x: number; phase: number }[];
   mapHud: { mode: string };
 }
@@ -32,6 +33,7 @@ export function Hero({
   facts,
   marquee,
   cue,
+  marqueeLabel,
   mapPins,
   mapHud,
 }: HeroProps) {
@@ -76,7 +78,7 @@ export function Hero({
       </div>
 
       <div className="hero__marquee">
-        <Marquee items={marquee} duration={64} label="Sistem yang berjalan" />
+        <Marquee items={marquee} duration={64} label={marqueeLabel} />
       </div>
     </section>
   );

@@ -43,13 +43,13 @@ const liveHosts = domains.hosts.filter(
   (h) => h.visibility === "showcase" && h.status === 200,
 );
 
-const NAV = [
+const NAV = (l: Locale) => [
   { id: "hero", label: "hero", n: "01" },
-  { id: "works", label: "karya", n: "02" },
-  { id: "capability", label: "matriks", n: "03" },
-  { id: "telemetry", label: "telemetri", n: "04" },
+  { id: "works", label: l === "id" ? "karya" : "work", n: "02" },
+  { id: "capability", label: l === "id" ? "matriks" : "matrix", n: "03" },
+  { id: "telemetry", label: l === "id" ? "telemetri" : "telemetry", n: "04" },
   { id: "instruments", label: "live", n: "05" },
-  { id: "contact", label: "kontak", n: "06" },
+  { id: "contact", label: l === "id" ? "kontak" : "contact", n: "06" },
 ];
 
 export function generateStaticParams() {
@@ -155,6 +155,7 @@ export default async function Home({
           ]}
           marquee={liveHosts.map((h) => h.host)}
           cue={t.hero.cue}
+          marqueeLabel={safeLocale === "id" ? "Sistem yang berjalan" : "Systems running"}
           mapPins={liveHosts.map((h, i) => ({
             label: h.host.split(".")[0] ?? h.host,
             x: ((i % 5) - 2) * 0.9 + (i % 2 ? 0.45 : -0.35),
@@ -179,6 +180,8 @@ export default async function Home({
             of: `${t.works.of} ${DOSSIERS.length}`,
             viewAll: t.works.viewAll,
             hint: t.works.hint,
+            heading: t.works.heading,
+            notLive: t.works.notLive,
           }}
           hrefAll={`/${safeLocale}/work`}
         />
@@ -220,22 +223,35 @@ export default async function Home({
             <Reveal>
               <div className="section__head">
                 <h2 id="fields-h" className="section__h" data-n="03b">
-                  Empat bidang
+                  {safeLocale === "id" ? "Empat bidang" : "Four fields"}
                 </h2>
                 <div className="section__meta">
-                  <span>spektrum · embedded · data · kuantitatif</span>
+                  <span>{t.hero.domains}</span>
                 </div>
               </div>
             </Reveal>
             <Reveal delay={80}>
               <Fields
-                heading="poster generatif — tiap pola diisi satu angka nyata dari snapshot"
-                items={[
-                  { kind: "spectrum", index: "S", title: "Spektrum", caption: "okupansi kanal", density: 0.55 },
-                  { kind: "embedded", index: "E", title: "Embedded", caption: "pin & jalur", density: 0.6 },
-                  { kind: "data", index: "D", title: "Data & GIS", caption: "matriks titik", density: 0.5 },
-                  { kind: "quant", index: "Q", title: "Kuantitatif", caption: "seri harga", density: 0.45 },
-                ]}
+                heading={
+                  safeLocale === "id"
+                    ? "poster generatif — tiap pola diisi satu angka nyata dari snapshot"
+                    : "generative posters — each pattern filled with a real number from the snapshot"
+                }
+                items={
+                  safeLocale === "id"
+                    ? [
+                        { kind: "spectrum", index: "S", title: "Spektrum", caption: "okupansi kanal", density: 0.55 },
+                        { kind: "embedded", index: "E", title: "Embedded", caption: "pin & jalur", density: 0.6 },
+                        { kind: "data", index: "D", title: "Data & GIS", caption: "matriks titik", density: 0.5 },
+                        { kind: "quant", index: "Q", title: "Kuantitatif", caption: "seri harga", density: 0.45 },
+                      ]
+                    : [
+                        { kind: "spectrum", index: "S", title: "Spectrum", caption: "channel occupancy", density: 0.55 },
+                        { kind: "embedded", index: "E", title: "Embedded", caption: "pins & traces", density: 0.6 },
+                        { kind: "data", index: "D", title: "Data & GIS", caption: "point matrix", density: 0.5 },
+                        { kind: "quant", index: "Q", title: "Quantitative", caption: "price series", density: 0.45 },
+                      ]
+                }
               />
             </Reveal>
           </div>
@@ -264,7 +280,7 @@ export default async function Home({
                 <div className="bento__wide">
                   <Waveform
                     series={seriesDays()}
-                    label="gelombang 368 hari"
+                    label={safeLocale === "id" ? "gelombang 368 hari" : "368-day wave"}
                     footnote={asOf}
                   />
                 </div>
@@ -300,7 +316,7 @@ export default async function Home({
                 <Network
                   nodes={liveHosts.map((h) => ({ host: h.host, app: h.app, ms: h.ms }))}
                   apex={site.deploy_host}
-                  label="topologi host"
+                  label={safeLocale === "id" ? "topologi host" : "host topology"}
                 />
               </div>
             </Reveal>
@@ -351,7 +367,7 @@ export default async function Home({
         </div>
       </footer>
 
-      <SectionNav items={NAV} />
+      <SectionNav items={NAV(safeLocale)} />
     </div>
   );
 }

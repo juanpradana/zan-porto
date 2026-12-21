@@ -20,7 +20,14 @@ import { COLOPHON } from "@/lib/content";
 
 const snapshot = getSnapshot();
 
-export const metadata: Metadata = { title: "Kolofon" };
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return { title: locale === "en" ? "Colophon" : "Kolofon" };
+}
 
 export function generateStaticParams() {
   return [{ locale: "id" }, { locale: "en" }];
@@ -70,7 +77,7 @@ export default async function ColophonPage({ params }: { params: Promise<{ local
           <div className="colo__block">
             <h2 className="colo__h mono-label">{l === "id" ? "Tumpukan" : "Stack"}</h2>
             <dl className="colo__list">
-              {COLOPHON.stack.map(([k, v]) => (
+              {COLOPHON.stack[l].map(([k, v]) => (
                 <div key={k} className="colo__row">
                   <dt>{k}</dt>
                   <dd>{v}</dd>
@@ -82,7 +89,7 @@ export default async function ColophonPage({ params }: { params: Promise<{ local
           <div className="colo__block">
             <h2 className="colo__h mono-label">{l === "id" ? "Dari mana angkanya" : "Where the numbers come from"}</h2>
             <dl className="colo__list">
-              {COLOPHON.numbers.map(([k, v]) => (
+              {COLOPHON.numbers[l].map(([k, v]) => (
                 <div key={k} className="colo__row">
                   <dt>{k}</dt>
                   <dd>{v}</dd>
@@ -117,7 +124,7 @@ export default async function ColophonPage({ params }: { params: Promise<{ local
         </div>
       </footer>
 
-      <SectionNav items={[{ id: "colophon", label: "kolofon", n: "05" }]} />
+      <SectionNav items={[{ id: "colophon", label: l === "id" ? "kolofon" : "colophon", n: "05" }]} />
     </div>
   );
 }

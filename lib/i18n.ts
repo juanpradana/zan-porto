@@ -131,7 +131,7 @@ export const DICT: Record<Locale, Dict> = {
       lang: "distribusi bahasa (byte nyata)",
     },
     instruments: {
-      heading: "Instrumen live",
+      heading: "Instrumen aktif",
       source: "diprobes ulang",
       probe: "diperiksa",
       status: "status",

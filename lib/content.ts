@@ -128,20 +128,38 @@ export const ARSIP: LabItem[] = [
 ];
 
 export const COLOPHON = {
-  stack: [
-    ["Framework", "Next.js 16.5.2 — App Router, 24 rute statis"],
-    ["Bahasa", "TypeScript 7.0.2, strict, tanpa any"],
-    ["Gaya", "Tailwind 4.3.5 + design/tokens.css"],
-    ["Gerak", "Canvas 2D + CSS; tanpa pustaka animasi"],
-    ["Data", "Snapshot GitHub di-commit; build tanpa token"],
-    ["Host", "apex farzani.my.id di belakang reverse proxy"],
-  ] as [string, string][],
-  numbers: [
-    ["Kontribusi", "contributionsCollection, 12 bulan terakhir"],
-    ["Repo", "user/repos?affiliation=owner,collaborator,organization_member"],
-    ["Bahasa", "partisi byte per repo, bukan hitung repo"],
-    ["Host", "scripts/check-domains.mjs, HTTPS GET + judul halaman"],
-  ] as [string, string][],
+  stack: {
+    id: [
+      ["Framework", "Next.js 16.5.2 — App Router, 24 rute statis"],
+      ["Bahasa", "TypeScript 7.0.2, strict, tanpa any"],
+      ["Gaya", "Tailwind 4.3.5 + design/tokens.css"],
+      ["Gerak", "Canvas 2D + CSS; tanpa pustaka animasi"],
+      ["Data", "Snapshot GitHub di-commit; build tanpa token"],
+      ["Host", "apex farzani.my.id di belakang reverse proxy"],
+    ] as [string, string][],
+    en: [
+      ["Framework", "Next.js 16.5.2 — App Router, 24 static routes"],
+      ["Language", "TypeScript 7.0.2, strict, no any"],
+      ["Styling", "Tailwind 4.3.5 + design/tokens.css"],
+      ["Motion", "Canvas 2D + CSS; no animation library"],
+      ["Data", "GitHub snapshot committed; tokenless build"],
+      ["Host", "farzani.my.id apex behind a reverse proxy"],
+    ] as [string, string][],
+  },
+  numbers: {
+    id: [
+      ["Kontribusi", "contributionsCollection, 12 bulan terakhir"],
+      ["Repo", "user/repos?affiliation=owner,collaborator,organization_member"],
+      ["Bahasa", "partisi byte per repo, bukan hitung repo"],
+      ["Host", "scripts/check-domains.mjs, HTTPS GET + judul halaman"],
+    ] as [string, string][],
+    en: [
+      ["Contributions", "contributionsCollection, last 12 months"],
+      ["Repos", "user/repos?affiliation=owner,collaborator,organization_member"],
+      ["Languages", "byte partition per repo, not a repo count"],
+      ["Hosts", "scripts/check-domains.mjs, HTTPS GET + page title"],
+    ] as [string, string][],
+  },
 };
 
 export const WORK_PAGE = {
