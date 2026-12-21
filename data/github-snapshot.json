@@ -1,6 +1,6 @@
 {
  "schema": "github-snapshot/2",
- "generated_at": "2026-12-16",
+ "generated_at": "2026-12-21",
  "source": "GitHub REST + GraphQL (affiliation=owner,collaborator,organization_member)",
  "identity": {
   "login": "juanpradana",
@@ -14,50 +14,22 @@
   "following": 23
  },
  "totals": {
-  "repos_reachable": 149,
-  "owned": 138,
+  "repos_reachable": 150,
+  "owned": 139,
   "owned_private": 60,
-  "owned_public": 78,
+  "owned_public": 79,
   "collaborator_repos": 11,
   "forks": 6,
   "stars_on_owned": 4,
   "first_repo": "2019-04-05"
  },
  "contributions_12mo": {
-  "total": 1015,
-  "commits_public": 463,
-  "restricted_private": 529,
+  "total": 958,
+  "commits_public": 405,
+  "restricted_private": 531,
   "pull_requests": 1,
   "issues": 3,
   "series": [
-   {
-    "d": "2025-12-14",
-    "n": 0
-   },
-   {
-    "d": "2025-12-15",
-    "n": 8
-   },
-   {
-    "d": "2025-12-16",
-    "n": 35
-   },
-   {
-    "d": "2025-12-17",
-    "n": 0
-   },
-   {
-    "d": "2025-12-18",
-    "n": 12
-   },
-   {
-    "d": "2025-12-19",
-    "n": 5
-   },
-   {
-    "d": "2025-12-20",
-    "n": 0
-   },
    {
     "d": "2025-12-21",
     "n": 0
@@ -1501,23 +1473,43 @@
    {
     "d": "2026-12-16",
     "n": 9
+   },
+   {
+    "d": "2026-12-17",
+    "n": 0
+   },
+   {
+    "d": "2026-12-18",
+    "n": 0
+   },
+   {
+    "d": "2026-12-19",
+    "n": 0
+   },
+   {
+    "d": "2026-12-20",
+    "n": 0
+   },
+   {
+    "d": "2026-12-21",
+    "n": 3
    }
   ]
  },
  "languages": {
-  "scope": "132 owned repos, excluding forks",
-  "total_bytes": 65744650,
+  "scope": "133 owned repos, excluding forks",
+  "total_bytes": 66004496,
   "by_language": {
    "Python": 24884002,
    "C": 23594793,
-   "TypeScript": 4211210,
-   "HTML": 3294751,
-   "JavaScript": 2139852,
+   "TypeScript": 4373357,
+   "HTML": 3295237,
+   "JavaScript": 2163461,
    "Makefile": 2097852,
    "C++": 1306107,
    "Rust": 867032,
+   "CSS": 862753,
    "PHP": 790962,
-   "CSS": 790043,
    "Blade": 679604,
    "Jupyter Notebook": 482386,
    "Batchfile": 175571,
@@ -1527,7 +1519,7 @@
    "Astro": 45746,
    "Assembly": 38280,
    "XS": 37024,
-   "Dockerfile": 28265,
+   "Dockerfile": 29159,
    "PowerShell": 26140,
    "EJS": 4186,
    "Mako": 1270,
@@ -1535,6 +1527,19 @@
   }
  },
  "repos_public": [
+  {
+   "name": "zan-porto",
+   "private": false,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 889,
+   "created": "2026-12-21",
+   "pushed": "2026-12-21",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
   {
    "name": "btc-cycle-radar",
    "private": false,
@@ -2577,6 +2582,19 @@
  "private_metadata_policy": "included — owner approved publishing private repo names (2026-12-16)",
  "repos_private": [
   {
+   "name": "prism-gate",
+   "private": true,
+   "fork": false,
+   "lang": "TypeScript",
+   "stars": 0,
+   "size_kb": 466,
+   "created": "2026-11-26",
+   "pushed": "2026-12-21",
+   "desc": "",
+   "topics": [],
+   "homepage": ""
+  },
+  {
    "name": "PRISM_Node",
    "private": true,
    "fork": false,
@@ -2586,19 +2604,6 @@
    "created": "2026-11-26",
    "pushed": "2026-12-16",
    "desc": "PRISM GATE Node firmware v2 - Wemos ESP32-S2 Mini + AS608 fingerprint, Pure MQTTS QoS1/LWT, offline-first LittleFS queue, NVS + captive portal provisioning",
-   "topics": [],
-   "homepage": ""
-  },
-  {
-   "name": "prism-gate",
-   "private": true,
-   "fork": false,
-   "lang": "TypeScript",
-   "stars": 0,
-   "size_kb": 406,
-   "created": "2026-11-26",
-   "pushed": "2026-12-16",
-   "desc": "",
    "topics": [],
    "homepage": ""
   },
