@@ -87,11 +87,12 @@
       "host": "kuala.[REDACTED].cloud",
       "repo": "KUALA-LA",
       "file": "/shots/kuala.webp",
-      "state": "authenticated-redacted",
-      "w": 1200,
-      "h": 750,
+      "state": "public",
+      "w": 1400,
+      "h": 689,
       "built_at": "2026-12-21",
-      "redaction": "Teks '[REDACTED] ... Kelas I Lampung' di header di-blur 7px"
+      "redaction": null,
+      "note": "Tangkapan asli dari pemilik, tanpa nama organisasi maupun data pribadi"
     },
     {
       "slug": "prism-gate",

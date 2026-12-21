@@ -143,7 +143,6 @@ export default async function DossierPage({
               <Shot
                 shot={shot}
                 alt={`Tangkapan layar ${d.title[l]}`}
-                ratio="16 / 9"
                 className="shot--hero"
                 loading="eager"
               />

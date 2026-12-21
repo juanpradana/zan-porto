@@ -1,9 +1,9 @@
-import type { Shot as ShotData } from "@/lib/shots";
+import { shotRatio, type Shot as ShotData } from "@/lib/shots";
 
 export interface ShotProps {
   shot: ShotData | null;
   alt: string;
-  /** rasio tampilan, default 16/10 sesuai tangkapan 1440x900 */
+  /** rasio tampilan; default mengikuti rasio asli tangkapan supaya tidak terpotong */
   ratio?: string;
   className?: string;
   loading?: "lazy" | "eager";
@@ -13,10 +13,10 @@ export interface ShotProps {
  * Tangkapan layar situs nyata. Ukuran intrinsik disertakan supaya tidak ada
  * pergeseran tata letak; gambar malas dimuat kecuali di layar pertama.
  */
-export function Shot({ shot, alt, ratio = "16 / 10", className, loading = "lazy" }: ShotProps) {
+export function Shot({ shot, alt, ratio, className, loading = "lazy" }: ShotProps) {
   if (!shot?.file) return null;
   return (
-    <figure className={`shot ${className ?? ""}`} style={{ aspectRatio: ratio }}>
+    <figure className={`shot ${className ?? ""}`} style={{ aspectRatio: ratio ?? shotRatio(shot) }}>
       <img
         src={shot.file}
         alt={alt}

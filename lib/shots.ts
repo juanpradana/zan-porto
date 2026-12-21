@@ -26,3 +26,8 @@ export function shotForHost(host: string): Shot | null {
 export function allShots(): Shot[] {
   return ITEMS;
 }
+
+/** Rasio asli tangkapan (w/h) sebagai nilai CSS aspect-ratio. */
+export function shotRatio(shot: Shot): string {
+  return shot.w && shot.h ? `${shot.w} / ${shot.h}` : "16 / 10";
+}
