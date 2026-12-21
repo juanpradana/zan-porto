@@ -103,3 +103,97 @@ git push -u origin main
 
 PRD §22 mencatat apa yang diambil (dan tidak diambil) dari tiap referensi:
 motionsites.ai, recordmee.com, kesai.dev, xikhar/papercraft, alexgreensh/anidoodle.
+
+---
+
+## Deploy
+
+### Docker (disarankan)
+
+```bash
+docker compose up -d --build      # http://127.0.0.1:3010
+docker compose logs -f web
+```
+
+Image memakai `output: "standalone"` — runtime hanya `node server.js` + `public/`
++ `.next/static`, tanpa `node_modules` penuh.
+
+### Tanpa Docker
+
+```bash
+npm ci
+npm run build
+PORT=3000 npm start               # atau: node .next/standalone/server.js
+```
+
+### Reverse proxy (nginx)
+
+```nginx
+server {
+  server_name farzani.my.id;
+
+  location / {
+    proxy_pass http://127.0.0.1:3010;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header X-Real-IP $remote_addr;
+  }
+
+  # aset ber-hash: cache panjang
+  location /_next/static/ {
+    proxy_pass http://127.0.0.1:3010;
+    expires 365d;
+    add_header Cache-Control "public, immutable";
+  }
+
+  # manifest & ikon: jangan di-cache lama, MIME manifest harus benar
+  location = /manifest.webmanifest {
+    proxy_pass http://127.0.0.1:3010;
+    default_type application/manifest+json;
+    expires -1;
+    add_header Cache-Control "no-cache" always;
+  }
+
+  location = /favicon.ico { proxy_pass http://127.0.0.1:3010; expires 7d; }
+}
+```
+
+### Pemeriksaan sebelum rilis
+
+```bash
+npm run check                      # tsc + privacy-audit (harus 0 temuan)
+npm run build
+curl -s -o /dev/null -w '%{http_code} %{content_type}\n' https://farzani.my.id/manifest.webmanifest
+curl -s -o /dev/null -w '%{http_code} %{content_type}\n' https://farzani.my.id/icons/icon-512.png
+curl -s https://farzani.my.id/robots.txt | head -3
+curl -s https://farzani.my.id/sitemap.xml | head -3
+```
+
+### Aset statis yang ikut terbit
+
+| Path | Isi |
+|---|---|
+| `/icons/icon-192.png`, `icon-512.png` | ikon PWA (wajib 192 + 512) |
+| `/icons/icon-maskable-512.png` | varian maskable (safe zone 80%) |
+| `/icons/apple-touch-icon.png` | 180×180 untuk iOS |
+| `/favicon.ico` | 16/32/48 |
+| `/og.png` | 1200×630 kartu Open Graph |
+| `/shots/*.webp` | 11 tangkapan karya |
+| `/manifest.webmanifest` | manifest PWA (`start_url: /id`) |
+| `/robots.txt`, `/sitemap.xml` | dibangkitkan dari data nyata |
+### Catatan service worker
+
+`sw.js` dibangkitkan otomatis oleh `scripts/gen-sw.mjs` (postbuild) dengan versi
+`BUILD_ID` — tidak perlu ditulis tangan, tidak ada daftar precache ber-
+hardcode. Perilaku: navigasi network-first (offline → `/id`), aset `/_next/static`
+cache-first, selebihnya stale-while-revalidate. Hanya didaftarkan di produksi
+(`components/pwa-register.tsx`).
+
+Karena itu, di balik proxy:
+
+- `/sw.js` dan `/manifest.webmanifest` **harus** `no-cache` (sudah di-set
+  `next.config.headers`, tapi proxy agresif bisa menimpa — kunci dengan aturan
+  nginx di atas).
+- Tanpa HTTPS, service worker tidak aktif di browser; situs tetap berfungsi
+  normal tanpa mode offline.

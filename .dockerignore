@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.gitignore
+docs
+design
+data/*.local.json
+*.log
+.DS_Store

@@ -14,7 +14,8 @@
     "audit:privacy": "node scripts/privacy-audit.mjs",
     "data:github": "node scripts/snapshot-github.mjs",
     "data:domains": "node scripts/check-domains.mjs",
-    "check": "npm run typecheck && npm run audit:privacy"
+    "check": "npm run typecheck && npm run audit:privacy",
+    "postbuild": "node scripts/gen-sw.mjs"
   },
   "dependencies": {
     "motion": "15.0.3",

@@ -1,0 +1,38 @@
+{
+  "name": "Farzani Ryuga B.A. — portofolio",
+  "short_name": "Farzani",
+  "description": "Instrumen yang mengukur dirinya sendiri. Setiap angka membawa sumber dan tanggal.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/id",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070A0C",
+  "theme_color": "#070A0C",
+  "categories": [
+    "portfolio",
+    "developer",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
