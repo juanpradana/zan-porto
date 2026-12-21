@@ -1,0 +1,137 @@
+{
+  "schema": "shots/1",
+  "captured_at": "2026-12-21",
+  "method": "Chromium 1440x900; host publik langsung, host login-gated via token API + redaksi blur teks instansi, repo belum-deploy dijalankan lokal; WebP q80 lebar 1200",
+  "note": "Tiga host institusi (kuala, prism-gate, simponi) ditangkap memakai token login, lalu setiap simpul teks yang memuat nama unit kerja di-blur 7px lewat CSS sebelum tangkapan diambil. SIMPONI dipotong pada 900 px, di atas baris tabel, supaya data pihak ketiga tidak ikut tertangkap. Tidak ada NIK, kredensial, atau koordinat di dalam gambar mana pun.",
+  "items": [
+    {
+      "slug": "pdf-utility",
+      "host": "pdf.farzani.my.id",
+      "repo": "pdf-utility",
+      "file": "/shots/pdf.webp",
+      "state": "public",
+      "w": 1200,
+      "h": 750
+    },
+    {
+      "slug": "3d-btc",
+      "host": "btc.farzani.my.id",
+      "repo": "3d-btc",
+      "file": "/shots/btc.webp",
+      "state": "public",
+      "w": 1200,
+      "h": 750
+    },
+    {
+      "slug": "btc-cycle-radar",
+      "host": "4btc.farzani.my.id",
+      "repo": "btc-cycle-radar",
+      "file": "/shots/4btc.webp",
+      "state": "public",
+      "w": 1200,
+      "h": 750
+    },
+    {
+      "slug": "bandarlampung-view",
+      "host": "bdlcctv.farzani.my.id",
+      "repo": "bandarlampung-view",
+      "file": "/shots/bdlcctv.webp",
+      "state": "public",
+      "w": 1200,
+      "h": 750
+    },
+    {
+      "slug": "email-receive",
+      "host": "remail.farzani.my.id",
+      "repo": "email-receive",
+      "file": "/shots/remail.webp",
+      "state": "public",
+      "w": 1200,
+      "h": 750
+    },
+    {
+      "slug": "pdf-sign",
+      "host": "lokal, dist statis",
+      "repo": "pdf-sign",
+      "file": "/shots/pdf-sign.webp",
+      "state": "local-build",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "run": "npm run build -> http.server :5174"
+    },
+    {
+      "slug": "spa-web",
+      "host": "lokal, uvicorn :3487 mode simulasi",
+      "repo": "spa-web",
+      "file": "/shots/prism.webp",
+      "state": "local-build",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "run": "SA_SIMULATE=true uvicorn server:app"
+    },
+    {
+      "slug": "dbm-converter",
+      "host": "lokal, dist statis",
+      "repo": "dbm-converter",
+      "file": "/shots/dbm-converter.webp",
+      "state": "local-build",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "run": "npm run build -> http.server :5175"
+    },
+    {
+      "slug": "kuala-la",
+      "host": "kuala.[REDACTED].cloud",
+      "repo": "KUALA-LA",
+      "file": "/shots/kuala.webp",
+      "state": "authenticated-redacted",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "redaction": "Teks '[REDACTED] ... Kelas I Lampung' di header di-blur 7px"
+    },
+    {
+      "slug": "prism-gate",
+      "host": "prism.[REDACTED].cloud",
+      "repo": "prism-gate",
+      "file": "/shots/prism-gate.webp",
+      "state": "authenticated-redacted",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "redaction": "Tidak ada teks instansi; tanpa redaksi"
+    },
+    {
+      "slug": "simponi",
+      "host": "simponi.[REDACTED].cloud",
+      "repo": "SIMPONI",
+      "file": "/shots/simponi.webp",
+      "state": "authenticated-redacted",
+      "w": 1200,
+      "h": 750,
+      "built_at": "2026-12-21",
+      "redaction": "Dipotong 900px di atas baris tabel; footer nama instansi tidak ikut tertangkap; blur 7px diterapkan"
+    },
+    {
+      "slug": "fintra",
+      "host": null,
+      "repo": "FINTRA",
+      "file": null,
+      "state": "no-ui",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "slug": "rf-controller-suite",
+      "host": null,
+      "repo": "rf-controller-suite",
+      "file": null,
+      "state": "no-ui",
+      "w": 0,
+      "h": 0
+    }
+  ]
+}

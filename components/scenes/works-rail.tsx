@@ -7,6 +7,8 @@ import type { Locale } from "@/lib/types";
 import { usePinProgress, useReducedMotion } from "@/lib/motion/hooks";
 
 import { Stamp } from "@/components/primitives/stamp";
+import { Shot } from "@/components/artifacts/shot";
+import { shotForRepo } from "@/lib/shots";
 
 export interface WorksRailProps {
   dossiers: Dossier[];
@@ -82,6 +84,12 @@ export function WorksRail({ dossiers, locale, labels, hrefAll }: WorksRailProps)
                       <span className="wcard__domain mono-label">{d.domain}</span>
                       <Stamp variant={d.tier === "green" ? "public" : "redacted"} />
                     </div>
+
+                    <Shot
+                      shot={shotForRepo(d.repo)}
+                      alt={`Tangkapan layar ${d.title[locale]}`}
+                      ratio="16 / 10"
+                    />
 
                     <h3 className="wcard__title">{d.title[locale]}</h3>
                     <p className="wcard__problem">{d.problem[locale]}</p>

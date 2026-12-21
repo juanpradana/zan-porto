@@ -5,6 +5,8 @@ import { useMemo, useState } from "react";
 import type { Dossier } from "@/content/dossiers";
 import type { Locale } from "@/lib/types";
 import { Stamp } from "@/components/primitives/stamp";
+import { Shot } from "@/components/artifacts/shot";
+import { shotForRepo } from "@/lib/shots";
 
 export interface WorkIndexProps {
   dossiers: Dossier[];
@@ -61,6 +63,7 @@ export function WorkIndex({ dossiers, locale, labels }: WorkIndexProps) {
           <li key={d.slug}>
             <a className="wrow" href={`/${locale}/work/${d.slug}`} data-cursor="read">
               <span className="wrow__n mono-label">{String(d.order).padStart(2, "0")}</span>
+              <Shot shot={shotForRepo(d.repo)} alt={`Tangkapan layar ${d.title[locale]}`} ratio="16 / 10" className="shot--thumb" />
               <span className="wrow__title">{d.title[locale]}</span>
               <span className="wrow__domain mono-label">{d.domain}</span>
               <span className="wrow__problem">{d.problem[locale]}</span>

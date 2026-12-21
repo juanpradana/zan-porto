@@ -15,6 +15,8 @@ import { Cursor } from "@/components/motion/cursor";
 import { Grain } from "@/components/motion/grain";
 import { Reveal } from "@/components/reveal";
 import { Stamp } from "@/components/primitives/stamp";
+import { Shot } from "@/components/artifacts/shot";
+import { shotForRepo, SHOTS_CAPTURED_AT } from "@/lib/shots";
 
 const site = getSite();
 
@@ -90,6 +92,7 @@ export default async function DossierPage({
   const prev = DOSSIERS[(i - 1 + DOSSIERS.length) % DOSSIERS.length]!;
   const next = DOSSIERS[(i + 1) % DOSSIERS.length]!;
   const c = T[l];
+  const shot = shotForRepo(d.repo);
 
   return (
     <div className="shell">
@@ -135,6 +138,21 @@ export default async function DossierPage({
                 <span className="mono-label">{c.notLive}</span>
               )}
             </div>
+
+            {shot ? (
+              <Shot
+                shot={shot}
+                alt={`Tangkapan layar ${d.title[l]}`}
+                ratio="16 / 9"
+                className="shot--hero"
+                loading="eager"
+              />
+            ) : null}
+            {shot ? (
+              <p className="dossier__shotcap mono-label">
+                {shot.host} · {l === "id" ? "dipotret" : "captured"} {SHOTS_CAPTURED_AT} · 1440×900
+              </p>
+            ) : null}
           </header>
 
           <section id="masalah" className="dossier__sec" aria-labelledby="h-masalah">
