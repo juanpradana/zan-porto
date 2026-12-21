@@ -2,7 +2,7 @@
   "schema": "shots/1",
   "captured_at": "2026-12-21",
   "method": "Chromium 1440x900; host publik langsung, host login-gated via token API + redaksi blur teks instansi, repo belum-deploy dijalankan lokal; WebP q80 lebar 1200",
-  "note": "Tiga host institusi (kuala, prism-gate, simponi) ditangkap memakai token login, lalu setiap simpul teks yang memuat nama unit kerja di-blur 7px lewat CSS sebelum tangkapan diambil. SIMPONI dipotong pada 900 px, di atas baris tabel, supaya data pihak ketiga tidak ikut tertangkap. Tidak ada NIK, kredensial, atau koordinat di dalam gambar mana pun.",
+  "note": "Tiga host institusi (kuala, prism-gate, simponi) ditangkap memakai token login, lalu setiap simpul teks yang memuat nama organisasi di-blur 7px lewat CSS sebelum tangkapan diambil. SIMPONI dipotong pada 900 px, di atas baris tabel, supaya data pihak ketiga tidak ikut tertangkap. Tidak ada NIK, kredensial, atau koordinat di dalam gambar mana pun.",
   "items": [
     {
       "slug": "pdf-utility",
