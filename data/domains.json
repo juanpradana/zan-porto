@@ -22,7 +22,7 @@
    "title": "Insinyur spektrum frekuensi. Menulis perangkat lunak yang menjalankannya.",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 419
+   "ms": 533
   },
   {
    "host": "pdf.farzani.my.id",
@@ -34,7 +34,7 @@
    "title": "Secure PDF Utility Suite — Pemrosesan PDF Aman & Privat",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 237
+   "ms": 194
   },
   {
    "host": "btc.farzani.my.id",
@@ -46,7 +46,7 @@
    "title": "BTC/USDT 3D Order Flow · Macro Topography",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 197
+   "ms": 136
   },
   {
    "host": "4btc.farzani.my.id",
@@ -58,7 +58,7 @@
    "title": "BTC Cycle Radar — Dashboard Valuasi Siklus Panjang Bitcoin",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 233
+   "ms": 218
   },
   {
    "host": "bdlcctv.farzani.my.id",
@@ -70,7 +70,7 @@
    "title": "CCTV Bandar Lampung — Peta & Multi-Stream",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 187
+   "ms": 183
   },
   {
    "host": "remail.farzani.my.id",
@@ -82,7 +82,7 @@
    "title": "remail.farzani.my.id",
    "server": "cloudflare",
    "cf_ray": true,
-   "ms": 183
+   "ms": 198
   },
   {
    "host": "kuala.balmonlampung.cloud",
@@ -95,7 +95,7 @@
    "title": "KUALA - Kualitas Layanan Infrastruktur Digital",
    "server": "nginx/1.27.5",
    "cf_ray": false,
-   "ms": 19
+   "ms": 20
   },
   {
    "host": "prism.balmonlampung.cloud",
@@ -108,7 +108,7 @@
    "title": "PRISM GATE — Smart Access OS",
    "server": "nginx/1.31.11",
    "cf_ray": false,
-   "ms": 24
+   "ms": 19
   },
   {
    "host": "simponi.balmonlampung.cloud",
@@ -121,7 +121,7 @@
    "title": "SIMPONI — Sistem Monitoring dan Penertiban",
    "server": "nginx/1.31.6",
    "cf_ray": false,
-   "ms": 21
+   "ms": 24
   }
  ]
 }
