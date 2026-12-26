@@ -1,6 +1,6 @@
 {
  "schema": "github-snapshot/2",
- "generated_at": "2026-12-25",
+ "generated_at": "2026-12-26",
  "source": "GitHub REST + GraphQL (affiliation=owner,collaborator,organization_member)",
  "identity": {
   "login": "juanpradana",
@@ -24,8 +24,8 @@
   "first_repo": "2019-04-05"
  },
  "contributions_12mo": {
-  "total": 964,
-  "commits_public": 410,
+  "total": 968,
+  "commits_public": 414,
   "restricted_private": 531,
   "pull_requests": 1,
   "issues": 3,
@@ -1508,19 +1508,23 @@
    },
    {
     "d": "2026-12-25",
-    "n": 1
+    "n": 5
+   },
+   {
+    "d": "2026-12-26",
+    "n": 0
    }
   ]
  },
  "languages": {
   "scope": "134 owned repos, excluding forks",
-  "total_bytes": 66095259,
+  "total_bytes": 66124980,
   "by_language": {
    "Python": 24888162,
    "C": 23594793,
    "TypeScript": 4379866,
    "HTML": 3295237,
-   "JavaScript": 2241213,
+   "JavaScript": 2270934,
    "Makefile": 2097852,
    "C++": 1306107,
    "Rust": 867032,
@@ -1549,7 +1553,7 @@
    "fork": false,
    "lang": "JavaScript",
    "stars": 0,
-   "size_kb": 621,
+   "size_kb": 680,
    "created": "2026-12-24",
    "pushed": "2026-12-25",
    "desc": "Extension browser (MV3) untuk mempercepat identifikasi spektrum frekuensi di dashboard ROL Postel: hapus massal marker, cocokkan XLSX referensi, deteksi selisih",
@@ -1562,9 +1566,9 @@
    "fork": false,
    "lang": "TypeScript",
    "stars": 0,
-   "size_kb": 946,
+   "size_kb": 947,
    "created": "2026-12-21",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "desc": "",
    "topics": [],
    "homepage": ""
