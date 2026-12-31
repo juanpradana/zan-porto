@@ -1,5 +1,5 @@
-/* dibangkitkan oleh scripts/gen-sw.mjs — versi 0Z7PiRfObIMmScCoToyrD */
-const CACHE = "farzani-shell-0Z7PiRfObIMmScCoToyrD";
+/* dibangkitkan oleh scripts/gen-sw.mjs — versi 7wIvLyUwPyCDxKUr7K4KW */
+const CACHE = "farzani-shell-7wIvLyUwPyCDxKUr7K4KW";
 const OFFLINE = "/id";
 
 self.addEventListener("install", (event) => {

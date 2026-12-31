@@ -298,6 +298,26 @@ export const DOSSIERS: Dossier[] = [
     featured: false,
     source: S,
   },
+  {
+    order: 140,
+    slug: "rol-identifikasi-helper",
+    domain: "spectrum",
+    tier: "green",
+    title: { id: "ROL Identifikasi Helper", en: "ROL Identifikasi Helper" },
+    problem: {
+      id: "Di dashboard identifikasi spektrum 80–806 MHz, hapus marker dan edit baris dilakukan satu per satu, berulang kali.",
+      en: "On the 80–806 MHz spectrum identification dashboard, deleting markers and editing rows was one-by-one, repeated.",
+    },
+    outcome: {
+      id: "Ekstensi MV3: hapus massal, edit status/client/teknis berjenjang, cocokkan XLSX — tanpa mengirim data ke luar.",
+      en: "MV3 extension: bulk delete, chained status/client/technical edits, XLSX matching — no data leaves the browser.",
+    },
+    stack: ["Chrome MV3", "chrome.storage.local", "XLSX parse", "Vanilla JS"],
+    repo: "rol-identifikasi-helper",
+    live: null,
+    featured: false,
+    source: S,
+  },
 ];
 
 export function featuredDossiers(): Dossier[] {

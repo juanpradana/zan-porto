@@ -28,7 +28,7 @@ Catatan keputusan pemilik setelah review. Ini yang berlaku; PRD §16 mengikutiny
 Semua 8 → 200 OK saat diprobe. Diverifikasi `node scripts/check-domains.mjs`
 (`8/9 reachable · 8 showcase · apex=1 (1 belum live) · reconciled: yes`).
 
-## Dossier — 13
+## Dossier — 14
 
 | # | Slug | Tier | Host |
 |---|---|---|---|
@@ -45,6 +45,7 @@ Semua 8 → 200 OK saat diprobe. Diverifikasi `node scripts/check-domains.mjs`
 | 11 | `spa-web` | green | — |
 | 12 | `dbm-converter` | green | — |
 | 13 | `fintra` | green | — |
+| 14 | `rol-identifikasi-helper` | green | — |
 
 Enam unggulan di beranda, tujuh sisanya di `/work`.
 

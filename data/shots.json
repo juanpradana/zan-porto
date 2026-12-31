@@ -133,6 +133,15 @@
       "state": "no-ui",
       "w": 0,
       "h": 0
+    },
+    {
+      "slug": "rol-identifikasi-helper",
+      "host": null,
+      "repo": "rol-identifikasi-helper",
+      "file": null,
+      "state": "no-ui",
+      "w": 0,
+      "h": 0
     }
   ]
 }

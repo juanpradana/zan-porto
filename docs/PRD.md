@@ -74,9 +74,9 @@ Jadi masalahnya bukan "tidak punya portofolio". Masalahnya:
 
 Data mentahnya sudah kuat dan tidak perlu dibesar-besarkan:
 
-- 138 repo milik sendiri (78 publik, 60 privat), 132 non-fork
+- 140 repo milik sendiri (80 publik, 60 privat), 134 non-fork
 - 1.015 kontribusi 12 bulan terakhir (463 commit publik + 529 restricted)
-- 24 bahasa, 62,7 MiB kode, Python 37,8% / C 35,9% — profil *embedded + data*, bukan web-only
+- 24 bahasa, 63,1 MiB kode, Python 37,7% / C 35,7% — profil *embedded + data*, bukan web-only
 - Rentang 2019-04-05 → sekarang, dengan 34 repo dibuat di 2026
 - 8 host showcase 200 OK + apex siap deploy, 2 zona DNS (§18.1)
 
@@ -151,7 +151,7 @@ sistem data yang menjalankannya.*
 
 1. **Nama + peran** (0–3 dtk) — tiga domain, bukan satu.
 2. **Angka nyata** (3–10 dtk) — 1.015 kontribusi, 138 repo, 24 bahasa.
-3. **Karya terpilih** (10–60 dtk) — 6 unggulan dari 13 dossier, tiap satu baris masalah + satu angka hasil.
+3. **Karya terpilih** (10–60 dtk) — 6 unggulan dari 14 dossier, tiap satu baris masalah + satu angka hasil.
 4. **Kedalaman** (1–10 mnt) — dossier: arsitektur, keputusan, retrospective.
 5. **Provenance** (opsional) — kolofon: bagaimana situs ini dibuat dan diukur.
 
@@ -479,7 +479,7 @@ Aturan keras:
 | — | Masthead | Nama pendek, tiga domain, toggle ID/EN, tombol ⌘K, titik status | — |
 | 01 | Hero | Nama besar (Archivo condensed), satu kalimat, trace kontribusi | 368 titik data |
 | 02 | Readout strip | 4 angka kunci, mono, dengan sumber | 1.015 · 138 · 24 · 60 privat |
-| 03 | Karya terpilih | 6 unggulan (dari 13), tiap: nomor, domain, judul, masalah, hasil, stack, status host | — |
+| 03 | Karya terpilih | 6 unggulan (dari 14), tiap: nomor, domain, judul, masalah, hasil, stack, status host | — |
 | 04 | Matriks kapabilitas | 4 domain × 3 kapabilitas, tiap baris punya tautan bukti | — |
 | 05 | Telemetri | Waterfall 53×7 kontribusi + distribusi bahasa (byte nyata) | 62,7 MiB |
 | 06 | Instrumen live | 10 sistem showcase berjalan, URL + status + `domains.json` | 200 OK |
@@ -505,7 +505,7 @@ Aturan keras:
 │  │  kontribusi    repo         bahasa      privat                            │
 │  │  └ snapshot 2026-12-16 ─────────────────────────                          │
 ├──┤                                                                           │
-│05│  KARYA TERPILIH                                 6 unggulan → 13           │
+│05│  KARYA TERPILIH                                 6 unggulan → 14           │
 │  │  ┌───────────────────────┬───────────────────────┬───────────────────────┐│
 │  │  │ 01 · embedded         │ 02 · spectrum         │ 03 · web              ││
 │  │  │ PRISM GATE            │ KUALA-LA              │ Bandar Lampung CCTV   ││
@@ -533,7 +533,7 @@ Aturan keras:
 │  ·········╱╲···╱╲╱╲·········╱╲············ │
 │  1.015     138      24     60 privat       │
 ├────────────────────────────────────────────┤
-│  KARYA TERPILIH         6 unggulan → 13    │
+│  KARYA TERPILIH         6 unggulan → 14    │
 │  ┌─────────────────┬─────────────────┐     │
 │  │ 01 embedded     │ 02 spectrum     │     │
 │  │ PRISM GATE      │ KUALA-LA        │     │
@@ -592,7 +592,7 @@ Aturan keras:
 - Filter = tombol chip mono, state di URL (`?domain=embedded&tier=amber`) supaya
   bisa dibagikan dan di-back. Tanpa JS → tetap tampil semua, filter disembunyikan.
 - Urutan default: `order` manual, bukan tanggal. Pemilik menentukan urutan naratif.
-- Hitungan hasil hidup di samping filter: `13 dari 13 dossier`.
+- Hitungan hasil hidup di samping filter: `14 dari 14 dossier`.
 - Kosong: "Tidak ada dossier yang cocok. [reset filter]" — bukan halaman kosong.
 - Setiap kartu: nomor, domain, judul, masalah 1 baris, hasil 1 angka, stack (maks 4),
   indikator tier, dan status host dari `domains.json` (`● 200` / `—`).
@@ -695,7 +695,7 @@ Esc menutup, tombol tutup 44×44 px.
 
 ### 10.2 Command palette (⌘K / Ctrl-K)
 
-- Membuka dari mana saja. Fuzzy search atas: rute, 13 dossier, repo (publik + privat, maks 20
+- Membuka dari mana saja. Fuzzy search atas: rute, 14 dossier, repo (publik + privat, maks 20
   hasil), dan 10 host showcase dari `domains.json`.
 - Setiap hasil mono: `tipe · judul · konteks`.
 - Panah atas/bawah, Enter, Esc. Fokus kembali ke pemicu saat ditutup.
@@ -848,7 +848,7 @@ saat dibutuhkan (`preload` dimatikan).
 | **Arsip** | Ada di repo, belum/tidak dipamerkan sebagai karya | Disebut di daftar arsip; tetap dihitung di statistik |
 | **Keluar** | Tidak disebut sama sekali | — |
 
-### 16.2 Dossier (13)
+### 16.2 Dossier (14)
 
 | Tier | Proyek | Catatan |
 |---|---|---|
@@ -864,7 +864,7 @@ saat dibutuhkan (`preload` dimatikan).
 | Green | `pdf-sign` | publik |
 | Green | `spa-web` | publik — okupansi spektrum SA124B (ITU-R) |
 | Green | `dbm-converter` | publik — PWA S-Meter |
-| Green | `FINTRA` | publik — bot Telegram finance tracker |
+| Green | `FINTRA` | publik — bot Telegram finance tracker |\n| Green | `rol-identifikasi-helper` | ekstensi browser identifikasi spektrum |
 
 ### 16.3 Checklist redaksi tangkapan layar
 
@@ -1087,7 +1087,7 @@ Ambil **1440×900** desktop dan **390×844** mobile bila responsif; simpan PNG a
 | # | Aset | Untuk | Catatan |
 |---|---|---|---|
 | A1 | ~~Email kontak publik~~ — **selesai:** `mjuanpradana@gmail.com` di `data/site.json` | footer | — |
-| A2 | Konfirmasi tier 13 dossier (§16.2) | gate | **wajib sebelum P3** |
+| A2 | Konfirmasi tier 14 dossier (§16.2) | gate | **wajib sebelum P3** |
 | A4 | Konfirmasi Next 15 vs 16.x | P1 | lihat R2 |
 
 > Tangkapan layar yang belum datang tidak menahan rilis: dossier tampil dengan plat
@@ -1117,7 +1117,7 @@ terpenuhi, dan `npm run check` hijau di commit yang di-deploy.
 |---|---|---|---|
 | R1 | ~~Subdomain final~~ — **selesai:** apex `farzani.my.id` | — | vhost `farzani.my.id.conf` → `host.docker.internal:3007`; `www` 301 → apex (§18.3) |
 | R2 | ~~Versi Next~~ — **selesai: 16.5.2** | — | dipin di `package.json` |
-| R3 | Tier 13 dossier (§16.2) belum dikonfirmasi | Blokir P3 | Default: ikut tabel §16.2 |
+| R3 | Tier 14 dossier (§16.2) belum dikonfirmasi | Blokir P3 | Default: ikut tabel §16.2 |
 | R4 | Dua bahasa = dua kali perawatan konten | Sedang | MDX terpisah; CI memeriksa slug sama di kedua file; terjemahan boleh menyusul |
 | R5 | Snapshot & status host bisa basi | Rendah | `generated_at` selalu tampil; skrip bisa dijalankan ulang kapan saja |
 | R6 | Snapshot butuh `gh` auth di mesin build | Rendah | Snapshot committed; build tidak memanggil GitHub |
